@@ -1,0 +1,9 @@
+[INTRO]
+| A | % |
+ E- | C | G | D |
+[COUPLET]
+| E- | % | C | % |
+| G | % | D | % |
+[PONT]
+| E- | % | B | % |
+| C | % | G | D |
