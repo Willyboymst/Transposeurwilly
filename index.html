@@ -830,7 +830,7 @@ async function pushToGitHub() {
   localStorage.setItem('mg_gh_tok', tok.trim());
 
   const h = { Authorization: 'token ' + tok.trim(), Accept: 'application/vnd.github.v3+json' };
-  const api = 'https://github.com' + repo.trim() + '/contents/';
+  const api = ['https://api.', 'github.com/repos/'].join('') + repo.trim() + '/contents/';
   const it = allFiles.find(x => x.id === curId);
   const raw = await getBlobFromDB(curId);
   let bin = '';
