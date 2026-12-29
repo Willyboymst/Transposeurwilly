@@ -1,0 +1,11 @@
+[INTRO]
+| A- | G | F | E |
+[COUPLET]
+| A- | G | F | E |
+| A- | E7 | A- | E7 |
+| A- | G | F | E |
+| A- | % | E7 | % |
+| A- | G | F | E |
+| D- | % | E7 | % |
+| A- | G | F | E |
+| A- | E7 | A- | E7 |
