@@ -1,38 +1,48 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,user-scalable=yes"><title>TransposeurWilly</title><style>
-:root{--s:1;--tpx:15px;--h:56px;--hr:1;--bg:#e2e8f0;--c:#fff;--p:#1e3a5f;--a:#2563eb;--as:#dbeafe;--b:#cbd5e1;--e:#d97706}*{box-sizing:border-box;margin:0;padding:0}body{font-family:sans-serif;background:var(--bg);color:#0f172a;min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden;width:100%}.tb{background:var(--p);color:#fff;padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;box-shadow:0 3px 10px rgba(0,0,0,.2);touch-action:manipulation}.t{font-weight:800;font-size:19px;letter-spacing:.3px}.bg{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);padding:6px 8px;border-radius:12px;touch-action:manipulation;flex-wrap:wrap;max-width:100%}button,.fl{background:rgba(255,255,255,.22);color:#fff;border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:10px 14px;font-size:17px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;min-width:46px;touch-action:manipulation;user-select:none;-webkit-user-select:none}button:active,.fl:active{background:rgba(255,255,255,.45);transform:scale(.97)}button.active{background:var(--e);border-color:#fff}button:disabled{opacity:.35;pointer-events:none}#fsd{min-width:34px;text-align:center;font-weight:800;font-size:18px}select.tsel{background:#fff;color:#0f172a;border:1px solid var(--b);border-radius:8px;padding:6px 8px;font-size:15px;font-weight:800;min-height:40px;cursor:pointer}input[type=file]{position:fixed;left:-9999px;opacity:0}#sw{position:relative;flex:1 1 220px;max-width:460px}#si{width:100%;padding:12px 40px 12px 14px;border-radius:10px;border:none;font-size:18px;outline:none;background:#fff;color:#0f172a;min-height:46px}.cs{position:absolute;right:4px;top:3px;background:0 0;border:none;color:#64748b;padding:6px 10px;min-height:40px;min-width:40px}#sr{display:none;position:absolute;top:calc(100% + 6px);left:0;right:0;background:#fff;color:#0f172a;border:2px solid var(--b);border-radius:12px;box-shadow:0 12px 28px rgba(0,0,0,.28);max-height:58vh;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;z-index:999}.si{padding:10px 12px;border-bottom:1px solid #f1f5f9;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:18px;font-weight:600}.si-t{flex:1;cursor:pointer;padding:6px 4px;display:flex;justify-content:space-between;align-items:center;gap:8px}.si:active,.si:hover{background:var(--as)}.si-add{background:#e2e8f0;color:#1e3a5f;border:none;border-radius:8px;padding:6px 12px;font-size:15px;font-weight:800;min-height:38px;min-width:38px}.si-add.in{background:#16a34a;color:#fff}
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,user-scalable=yes"><title>TransposeurWilly</title><style id="printDyn"></style><style>
+:root{--s:1;--gw:100%;--h:56px;--bg:#e2e8f0;--c:#fff;--p:#1e3a5f;--a:#2563eb;--as:#dbeafe;--b:#cbd5e1;--e:#d97706}*{box-sizing:border-box;margin:0;padding:0}body{font-family:sans-serif;background:var(--bg);color:#0f172a;min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden;width:100%}.tb{background:var(--p);color:#fff;padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;box-shadow:0 3px 10px rgba(0,0,0,.2);touch-action:manipulation}.t{font-weight:800;font-size:19px;letter-spacing:.3px}.bg{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);padding:6px 8px;border-radius:12px;touch-action:manipulation;flex-wrap:wrap;max-width:100%}button,.fl{background:rgba(255,255,255,.22);color:#fff;border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:10px 14px;font-size:17px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;min-width:46px;touch-action:manipulation;user-select:none;-webkit-user-select:none}button:active,.fl:active{background:rgba(255,255,255,.45);transform:scale(.97)}button.active{background:var(--e);border-color:#fff}button:disabled{opacity:.35;pointer-events:none}#fsd{min-width:34px;text-align:center;font-weight:800;font-size:18px}select.tsel{background:#fff;color:#0f172a;border:1px solid var(--b);border-radius:8px;padding:6px 8px;font-size:15px;font-weight:800;min-height:40px;cursor:pointer}input[type=file]{position:fixed;left:-9999px;opacity:0}#sw{position:relative;flex:1 1 220px;max-width:460px}#si{width:100%;padding:12px 40px 12px 14px;border-radius:10px;border:none;font-size:18px;outline:none;background:#fff;color:#0f172a;min-height:46px}.cs{position:absolute;right:4px;top:3px;background:0 0;border:none;color:#64748b;padding:6px 10px;min-height:40px;min-width:40px}#sr{display:none;position:absolute;top:calc(100% + 6px);left:0;right:0;background:#fff;color:#0f172a;border:2px solid var(--b);border-radius:12px;box-shadow:0 12px 28px rgba(0,0,0,.28);max-height:58vh;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;z-index:999}.si{padding:10px 12px;border-bottom:1px solid #f1f5f9;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:18px;font-weight:600}.si-t{flex:1;cursor:pointer;padding:6px 4px;display:flex;justify-content:space-between;align-items:center;gap:8px}.si:active,.si:hover{background:var(--as)}.si-add{background:#e2e8f0;color:#1e3a5f;border:none;border-radius:8px;padding:6px 12px;font-size:15px;font-weight:800;min-height:38px;min-width:38px}.si-add.in{background:#16a34a;color:#fff}
 .only-score{display:none!important}body.has-score .only-score{display:flex!important}body.has-score .only-home{display:none!important}
+#toast{display:none;position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:2000;background:#0f172a;color:#fff;padding:12px 20px;border-radius:12px;font-size:16px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.cr-bar{display:none;background:#ecfdf5;color:#065f46;padding:10px 16px;font-size:15px;font-weight:700;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border-bottom:2px solid #10b981}body.is-creator .cr-bar{display:flex}
 .sl-bar{display:none;background:#0f172a;color:#fff;padding:8px 16px;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:16px;font-weight:700}body.sl-on .sl-bar{display:flex}body.fs.sl-on .sl-bar{display:none}.sl-nav{display:flex;align-items:center;gap:8px}.sl-nav button{min-height:42px;padding:6px 14px;font-size:16px}
 .eb{display:none;background:#fef3c7;color:#92400e;padding:10px 16px;font-size:15px;font-weight:700;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border-bottom:2px solid #f59e0b}body.em .eb{display:flex}.eb-btns{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.eb-btns button{min-height:40px;padding:6px 10px;font-size:15px}#sv{background:#16a34a}#sv.dirty{background:#dc2626;animation:pulse 1.4s infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.75}}
 #fsb{display:none;position:fixed;top:8px;right:8px;left:8px;z-index:500;background:rgba(30,58,95,.95);padding:8px 10px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.35);align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;touch-action:manipulation}#fsb button{padding:8px 12px;font-size:17px;min-height:42px;min-width:42px}body.fs .tb{display:none}body.fs #fsb{display:flex}body.fs .sc{padding:4px}body.fs #sh{max-width:100%;min-height:calc(100vh - 8px);padding:66px 12px 12px;border-radius:6px}
-.sc{flex:1;padding:12px;display:flex;justify-content:center;align-items:flex-start;touch-action:pan-x pan-y pinch-zoom}#sh{background:var(--c);width:100%;max-width:980px;min-height:calc(100vh - 110px);padding:18px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.1);display:flex;flex-direction:column;touch-action:pan-x pan-y pinch-zoom}.es,.er{text-align:center;padding:50px 16px;color:#475569;font-size:18px;line-height:1.6;margin:auto}.er{color:#dc2626;font-weight:700}.gh{border-bottom:2px solid var(--p);padding-bottom:6px;margin-bottom:10px;flex-shrink:0}.gt{font-size:clamp(18px,4vw,24px);line-height:1.2;font-weight:800;text-align:center;color:#0f172a}body.em .gt{cursor:pointer;background:#fef3c7;border-radius:6px;padding:2px 6px}.gm{display:flex;justify-content:space-between;font-size:13px;color:#475569;margin-top:3px}.gs{font-weight:800;font-size:var(--tpx);text-transform:uppercase;color:#1e3a5f;margin:8px 0 4px}body.em .gs{cursor:pointer;background:#fef3c7;border-radius:4px;padding:2px 6px;display:inline-block}.gtxt{font-weight:700;font-size:var(--tpx);font-style:italic;color:#334155;margin:6px 0 4px}body.em .gtxt{cursor:pointer;background:#fef3c7;border-radius:4px;padding:2px 6px;display:inline-block}
-.gr{display:flex;align-items:stretch;margin-bottom:8px;gap:6px}.gr .gg{flex:1;margin-bottom:0}.gn{width:96px;min-width:96px;max-width:96px;padding:2px 4px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:calc(14px * var(--s));line-height:1.1;overflow:hidden;color:#1e3a5f;background:#f8fafc;border:1px dashed #94a3b8;border-radius:8px;text-align:center;word-break:break-word}body.em .gn{cursor:pointer;background:#fef3c7;border-color:#d97706}.gn-add{width:96px;min-width:96px;background:#f1f5f9;color:#475569;border:1px dashed #94a3b8;border-radius:8px;padding:2px 4px;font-size:13px;min-height:20px}
+.sc{flex:1;padding:12px;display:flex;justify-content:center;align-items:flex-start;touch-action:pan-x pan-y pinch-zoom}#sh{background:var(--c);width:100%;max-width:980px;min-height:calc(100vh - 110px);padding:18px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.1);display:flex;flex-direction:column;position:relative;touch-action:pan-x pan-y pinch-zoom}.es,.er{text-align:center;padding:50px 16px;color:#475569;font-size:18px;line-height:1.6;margin:auto}.er{color:#dc2626;font-weight:700}.gh{border-bottom:2px solid var(--p);padding-bottom:6px;margin-bottom:10px;flex-shrink:0}.gt{font-size:clamp(18px,4vw,24px);line-height:1.2;font-weight:800;text-align:center;color:#0f172a}body.em .gt{cursor:pointer;background:#fef3c7;border-radius:6px;padding:2px 6px}.gm{display:flex;justify-content:space-between;font-size:13px;color:#475569;margin-top:3px}.gs{font-weight:800;font-size:15px;text-transform:uppercase;color:#1e3a5f;margin:8px 0 4px}body.em .gs{cursor:pointer;background:#fef3c7;border-radius:4px;padding:2px 6px;display:inline-block}.gtxt{font-weight:700;font-size:15px;font-style:italic;color:#334155;margin:6px 0 4px}body.em .gtxt{cursor:pointer;background:#fef3c7;border-radius:4px;padding:2px 6px;display:inline-block}
+.gr{display:flex;align-items:stretch;margin-bottom:8px;gap:6px;width:var(--gw);max-width:100%}.gr .gg{flex:1;margin-bottom:0}.gn{width:96px;min-width:96px;max-width:96px;padding:2px 4px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:calc(14px * var(--s));line-height:1.1;overflow:hidden;color:#1e3a5f;background:#f8fafc;border:1px dashed #94a3b8;border-radius:8px;text-align:center;word-break:break-word}body.em .gn{cursor:pointer;background:#fef3c7;border-color:#d97706}.gn-add{width:96px;min-width:96px;background:#f1f5f9;color:#475569;border:1px dashed #94a3b8;border-radius:8px;padding:2px 4px;font-size:13px;min-height:20px}
 .gg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid #0f172a;border-left:2px solid #0f172a;margin-bottom:8px}.gc{border-right:2px solid #0f172a;border-bottom:2px solid #0f172a;min-height:var(--h);padding:4px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:calc(20px * var(--s));text-align:center;word-break:normal;overflow-wrap:anywhere;color:#0f172a}body.em .gc{cursor:pointer}.gc.lc{font-size:calc(16px * var(--s))}.gc.sp{justify-content:space-between;padding:5px 7px;background:linear-gradient(to bottom right,transparent 49%,#cbd5e1 49.5%,#cbd5e1 50.5%,transparent 51%)}.gc.sp .c1{align-self:flex-start;font-size:calc(16px * var(--s))}.gc.sp .c2{align-self:flex-end;font-size:calc(16px * var(--s))}#ps{width:100%;max-height:calc(100vh - 155px);height:auto;display:block;margin:auto;object-fit:contain;touch-action:pan-x pan-y pinch-zoom}body.fs #ps{max-height:calc(100vh - 84px)}
-#prbar{display:none;position:fixed;top:0;left:0;right:0;z-index:600;background:#0f172a;color:#fff;padding:8px 12px;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;box-shadow:0 4px 14px rgba(0,0,0,.4)}#prbar button{min-height:40px;padding:6px 10px;font-size:15px}body.prev-a4 .tb,body.prev-a4 .eb,body.prev-a4 #fsb,body.prev-a4 .sl-bar{display:none!important}body.prev-a4 #prbar{display:flex}body.prev-a4{background:#475569;overflow-y:auto}body.prev-a4 .sc{padding:64px 12px 24px;min-height:100vh;align-items:flex-start}body.prev-a4 #sh{width:min(94vw,calc((100vh - 88px) * 0.707));max-width:none;aspect-ratio:210/297;min-height:0;height:auto;padding:24px;border-radius:2px;box-shadow:0 12px 36px rgba(0,0,0,.55);margin:auto;position:relative;overflow:hidden}body.prev-a4 .gn-add{visibility:hidden}body.prev-a4 .gn{border:none;background:transparent}
-.mb{display:none;position:fixed;inset:0;background:rgba(15,23,42,.65);z-index:1000;align-items:center;justify-content:center;padding:16px}.mb.open{display:flex}.mc{background:#fff;border-radius:14px;padding:20px;width:100%;max-width:440px;max-height:88vh;display:flex;flex-direction:column}#ei,.sl-in{width:100%;padding:12px;font-size:18px;font-weight:700;border:2px solid var(--b);border-radius:8px;margin:10px 0}.ch{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.cb{background:#f1f5f9;color:#0f172a;border:1px solid var(--b);padding:8px 11px;font-size:16px;min-height:38px;min-width:38px}.sl-tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:8px;border-bottom:2px solid #e2e8f0}.sl-tab{background:#f1f5f9;color:#0f172a;border:1px solid var(--b);padding:8px 12px;font-size:15px;min-height:40px;white-space:nowrap}.sl-tab.act{background:var(--p);color:#fff;border-color:var(--p)}.sl-list{flex:1;overflow-y:auto;border:1px solid var(--b);border-radius:10px;margin:8px 0;min-height:120px;max-height:44vh}.sl-row{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:10px 12px;border-bottom:1px solid #f1f5f9;font-size:16px;font-weight:700}.sl-row.cur{background:var(--as)}.sl-row-n{flex:1;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sl-act{display:flex;gap:4px}.sl-act button{min-height:36px;min-width:36px;padding:4px 8px;font-size:14px;background:#e2e8f0;color:#0f172a;border:none}.sl-act button.del{background:#fee2e2;color:#dc2626}.sync-sec{margin-bottom:10px}.sync-sec h4{font-size:14px;color:#1e3a5f;margin-bottom:4px}
-@media print{@page{size:A4 portrait;margin:0}html,body{background:#fff!important;color:#000!important;min-height:0!important;height:auto!important;display:block!important;margin:0!important;padding:0!important}.tb,.eb,#fsb,#prbar,.sl-bar,.gn-add,.mb{display:none!important}.sc{padding:0!important;display:block!important}#sh{box-shadow:none!important;border-radius:0!important;padding:11mm!important;max-width:100%!important;width:100%!important;aspect-ratio:auto!important;min-height:0!important;height:auto!important;display:block!important;overflow:visible!important}.gh{padding-bottom:4px!important;margin-bottom:8px!important;border-bottom:2px solid #000!important}.gt{font-size:20px!important;margin-bottom:2px!important;background:none!important}.gm{font-size:11px!important}.gs,.gtxt{font-size:var(--tpx)!important;margin:7px 0 3px!important;background:none!important;break-after:avoid;page-break-after:avoid}.gr{display:flex!important;align-items:stretch!important;margin-bottom:6px!important;gap:6px!important;break-inside:avoid;page-break-inside:avoid}.gg{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;border-top:2px solid #000!important;border-left:2px solid #000!important}.gc{height:var(--h)!important;min-height:var(--h)!important;border-right:2px solid #000!important;border-bottom:2px solid #000!important;display:flex!important;align-items:center!important;justify-content:center!important;font-size:calc(19px * var(--s))!important;padding:3px!important;word-break:normal!important;overflow:hidden!important}.gc.lc{font-size:calc(15px * var(--s))!important}.gc.sp{display:flex!important;justify-content:space-between!important;padding:4px 6px!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.gc.sp .c1{align-self:flex-start!important;font-size:calc(15px * var(--s))!important}.gc.sp .c2{align-self:flex-end!important;font-size:calc(15px * var(--s))!important}.gn{width:84px!important;min-width:84px!important;max-width:84px!important;border:none!important;background:none!important;font-size:calc(13px * var(--s))!important;line-height:1.1!important}#ps{width:100%!important;max-height:92vh!important;height:auto!important}}
+#prbar{display:none;position:fixed;top:0;left:0;right:0;z-index:600;background:#0f172a;color:#fff;padding:8px 12px;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;box-shadow:0 4px 14px rgba(0,0,0,.4)}#prbar button{min-height:38px;padding:6px 10px;font-size:14px}body.prev-a4 .tb,body.prev-a4 .eb,body.prev-a4 .cr-bar,body.prev-a4 #fsb,body.prev-a4 .sl-bar{display:none!important}body.prev-a4 #prbar{display:flex}body.prev-a4{background:#475569;overflow-y:auto}body.prev-a4 .sc{padding:64px 12px 24px;min-height:100vh;align-items:flex-start}body.prev-a4 #sh{width:min(94vw,calc((100vh - 88px) * 0.707));max-width:none;aspect-ratio:210/297;min-height:0;height:auto;padding:24px;border-radius:2px;box-shadow:0 12px 36px rgba(0,0,0,.55);margin:auto;position:relative;overflow:hidden}body.prev-a4 .gn-add{visibility:hidden}body.prev-a4 .gn{border:none;background:transparent}
+.drag-r,.drag-b{display:none;position:absolute;background:rgba(37,99,235,.25);z-index:20}body.prev-a4 .drag-r{display:block;top:60px;right:0;width:14px;bottom:20px;cursor:ew-resize;border-left:2px dashed #2563eb}body.prev-a4 .drag-b{display:block;left:20px;right:20px;bottom:0;height:14px;cursor:ns-resize;border-top:2px dashed #2563eb}
+.mb{display:none;position:fixed;inset:0;background:rgba(15,23,42,.65);z-index:1000;align-items:center;justify-content:center;padding:16px}.mb.open{display:flex}.mc{background:#fff;border-radius:14px;padding:20px;width:100%;max-width:440px;max-height:88vh;display:flex;flex-direction:column}#ei,.sl-in{width:100%;padding:12px;font-size:18px;font-weight:700;border:2px solid var(--b);border-radius:8px;margin:8px 0}.ch{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.cb{background:#f1f5f9;color:#0f172a;border:1px solid var(--b);padding:8px 11px;font-size:16px;min-height:38px;min-width:38px}.sl-tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:8px;border-bottom:2px solid #e2e8f0}.sl-tab{background:#f1f5f9;color:#0f172a;border:1px solid var(--b);padding:8px 12px;font-size:15px;min-height:40px;white-space:nowrap}.sl-tab.act{background:var(--p);color:#fff;border-color:var(--p)}.sl-list{flex:1;overflow-y:auto;border:1px solid var(--b);border-radius:10px;margin:8px 0;min-height:120px;max-height:44vh}.sl-row{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:10px 12px;border-bottom:1px solid #f1f5f9;font-size:16px;font-weight:700}.sl-row.cur{background:var(--as)}.sl-row-n{flex:1;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sl-act{display:flex;gap:4px}.sl-act button{min-height:36px;min-width:36px;padding:4px 8px;font-size:14px;background:#e2e8f0;color:#0f172a;border:none}.sl-act button.del{background:#fee2e2;color:#dc2626}.sync-sec{margin-bottom:10px}.sync-sec h4{font-size:14px;color:#1e3a5f;margin-bottom:4px}
+@media print{@page{size:A4 portrait;margin:0}html,body{background:#fff!important;color:#000!important;min-height:0!important;height:auto!important;display:block!important;margin:0!important;padding:0!important}.tb,.eb,.cr-bar,#fsb,#prbar,.sl-bar,.gn-add,.mb,.drag-r,.drag-b,#toast{display:none!important}.sc{padding:0!important;display:block!important}#sh{box-shadow:none!important;border-radius:0!important;padding:11mm!important;max-width:100%!important;width:100%!important;aspect-ratio:auto!important;min-height:0!important;height:auto!important;display:block!important;overflow:visible!important}.gh{padding-bottom:4px!important;margin-bottom:8px!important;border-bottom:2px solid #000!important}.gt{font-size:20px!important;margin-bottom:2px!important;background:none!important}.gm{font-size:11px!important}.gs,.gtxt{margin:7px 0 3px!important;background:none!important;break-after:avoid;page-break-after:avoid}.gr{display:flex!important;align-items:stretch!important;margin-bottom:6px!important;gap:6px!important;break-inside:avoid;page-break-inside:avoid}.gg{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;border-top:2px solid #000!important;border-left:2px solid #000!important}.gc{border-right:2px solid #000!important;border-bottom:2px solid #000!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:3px!important;word-break:normal!important;overflow:hidden!important}.gc.sp{display:flex!important;justify-content:space-between!important;padding:4px 6px!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.gc.sp .c1{align-self:flex-start!important}.gc.sp .c2{align-self:flex-end!important}.gn{width:84px!important;min-width:84px!important;max-width:84px!important;border:none!important;background:none!important;line-height:1.1!important}#ps{width:100%!important;max-height:92vh!important;height:auto!important}}
 </style></head><body>
-<div id="prbar"><span>📄 Aperçu A4</span><button onpointerdown="hld(event,()=>cH(-6))">H-</button><span id="prhval" style="font-weight:800;font-size:14px">H 100%</span><button onpointerdown="hld(event,()=>cH(6))">H+</button><button onpointerdown="hld(event,()=>cF(-.05))">A-</button><span id="prfval" style="font-weight:800;font-size:14px">A 100%</span><button onpointerdown="hld(event,()=>cF(.05))">A+</button><select class="tsel tsel-sync" onchange="setTextPx(this.value)" title="Taille du texte libre"><option value="12">Texte 12</option><option value="14">Texte 14</option><option value="15" selected>Texte 15</option><option value="18">Texte 18</option><option value="21">Texte 21</option><option value="24">Texte 24</option><option value="28">Texte 28</option></select><button style="background:#0284c7" onclick="fitOnePageA4()">🗜 Auto 1 page</button><button style="background:#16a34a" onclick="window.print()">🖨 Imprimer</button><button style="background:#dc2626" onclick="closePrintPreview()">✕</button></div>
-<div id="fsb"><button id="fslp" onclick="navSL(-1)" style="display:none">◀</button><button onpointerdown="hld(event,()=>cT(-1))">- ½</button><span id="fsd">0</span><button onpointerdown="hld(event,()=>cT(1))">+ ½</button><button id="fab" onclick="tA()"># / b</button><span style="opacity:.4">|</span><button onpointerdown="hld(event,()=>cF(-.05))">A-</button><button onpointerdown="hld(event,()=>cF(.05))">A+</button><button onpointerdown="hld(event,()=>cH(-6))">H-</button><button onpointerdown="hld(event,()=>cH(6))">H+</button><button id="fsln" onclick="navSL(1)" style="display:none">▶</button><span style="opacity:.4">|</span><button onclick="openPrintPreview()">🖨</button><button style="background:#dc2626" onclick="tFS()">✕</button></div>
-<div class="tb"><span class="t">TransposeurWilly</span><div class="bg only-home"><button onclick="impmd.classList.add('open')">📥 Importer</button><button id="phb" onclick="openCam()">📷 Photo IA</button><button onclick="openNewGrid()">📝 Créer grille</button><button onclick="openSL()">📋 Setlists</button><button onclick="openSyncModal()">🔄 Synchro</button></div><div id="sw"><input type="text" id="si" autocomplete="off" placeholder="🔍 Chercher un titre..."><button class="cs" type="button" onclick="cS()">✕</button><div id="sr"></div></div><div class="bg only-score"><button onclick="openSL()">📋</button><button id="favb" onclick="toggleCurInSL()">☆</button><button id="eb" onclick="tE()">✏</button><button onclick="tFS()">⛶</button><button onclick="openPrintPreview()">🖨</button><button onclick="closeScore()">🏠</button></div></div>
+<div id="toast"></div>
+<div id="prbar"><span>📄 Aperçu A4</span><button onpointerdown="hld(event,()=>cH(-8))">H-</button><span id="prhval" style="font-weight:800;font-size:13px">H 100%</span><button onpointerdown="hld(event,()=>cH(8))">H+</button><button onpointerdown="hld(event,()=>cW(-5))">L-</button><span id="prwval" style="font-weight:800;font-size:13px">L 100%</span><button onpointerdown="hld(event,()=>cW(5))">L+</button><button onpointerdown="hld(event,()=>cF(-.08))">A-</button><span id="prfval" style="font-weight:800;font-size:13px">A 100%</span><button onpointerdown="hld(event,()=>cF(.08))">A+</button><button style="background:#0284c7" onclick="fitOnePageA4()">🗜 Remplir 1 page</button><button style="background:#16a34a" onclick="launchNativePrint()">🖨 Imprimer</button><button style="background:#dc2626" onclick="closePrintPreview()">✕</button></div>
+<div id="fsb"><button id="fslp" onclick="navSL(-1)" style="display:none">◀</button><button onpointerdown="hld(event,()=>cT(-1))">- ½</button><span id="fsd">0</span><button onpointerdown="hld(event,()=>cT(1))">+ ½</button><button id="fab" onclick="tA()"># / b</button><span style="opacity:.4">|</span><button onpointerdown="hld(event,()=>cF(-.08))">A-</button><button onpointerdown="hld(event,()=>cF(.08))">A+</button><button onpointerdown="hld(event,()=>cH(-8))">H-</button><button onpointerdown="hld(event,()=>cH(8))">H+</button><button id="fsln" onclick="navSL(1)" style="display:none">▶</button><span style="opacity:.4">|</span><button onclick="openPrintPreview()">🖨</button><button style="background:#dc2626" onclick="tFS()">✕</button></div>
+<div class="tb"><span class="t">TransposeurWilly</span><div class="bg only-home"><button onclick="impmd.classList.add('open')">📥 Importer</button><button id="phb" onclick="openCam()">📷 Photo IA</button><button style="background:#0f766e" onclick="openCreator()">✨ Mode Creator</button><button onclick="openSL()">📋 Setlists</button><button onclick="openSyncModal()">🔄 Synchro</button></div><div id="sw"><input type="text" id="si" autocomplete="off" placeholder="🔍 Chercher un titre..."><button class="cs" type="button" onclick="cS()">✕</button><div id="sr"></div></div><div class="bg only-score"><button onclick="openSL()">📋</button><button id="favb" onclick="toggleCurInSL()">☆</button><button id="eb" onclick="tE()">✏</button><button id="expb" onclick="openExportMenu()">📤</button><button onclick="tFS()">⛶</button><button onclick="openPrintPreview()">🖨</button><button onclick="closeScore()">🏠</button></div></div>
+<div class="cr-bar" id="crbar"><span>✨ Aperçu Mode Creator (non enregistré)</span><div style="display:flex;gap:8px"><button style="background:#0f766e;min-height:40px;padding:6px 12px;font-size:15px" onclick="backToCreator()">← Mode Creator</button><button style="background:#16a34a;min-height:40px;padding:6px 14px;font-size:15px" onclick="validateCreatorGrid()">✅ Valider & Créer la grille</button></div></div>
 <div class="sl-bar" id="slbar"><span id="slinfo">Setlist</span><div class="sl-nav"><button id="slp" onclick="navSL(-1)">◀ Précédent</button><button id="sln" onclick="navSL(1)">Suivant ▶</button><button style="background:#dc2626" onclick="exitSL()">Quitter liste</button></div></div>
-<div class="eb"><span>✏ Édition</span><div class="eb-btns"><button style="background:#1e3a5f" onpointerdown="hld(event,()=>cT(-1))">- ½</button><span id="esd" style="font-weight:800;min-width:26px;text-align:center">0</span><button style="background:#1e3a5f" onpointerdown="hld(event,()=>cT(1))">+ ½</button><button style="background:#1e3a5f" onclick="tA()"># / b</button><button style="background:#334155" onpointerdown="hld(event,()=>cF(-.05))">A-</button><button style="background:#334155" onpointerdown="hld(event,()=>cF(.05))">A+</button><select class="tsel tsel-sync" onchange="setTextPx(this.value)" title="Taille du texte libre"><option value="12">Texte 12</option><option value="14">Texte 14</option><option value="15" selected>Texte 15</option><option value="18">Texte 18</option><option value="21">Texte 21</option><option value="24">Texte 24</option><option value="28">Texte 28</option></select><button style="background:#0f766e" onclick="openRawEditor()">📝 Texte brut</button><button style="background:#475569" onpointerdown="hld(event,()=>cH(-6))">H-</button><button style="background:#475569" onpointerdown="hld(event,()=>cH(6))">H+</button><button id="ghb" style="background:#2563eb" onclick="pushToGitHub()">☁ GitHub</button><button style="background:#64748b" onclick="archiveCurrent()">🗑 Mettre à la corbeille</button><button id="sv" onclick="sM()">💾 Sauver</button><button style="background:#d97706" onclick="rE()">Réinitialiser</button><button style="background:#dc2626" onclick="tE()">✕</button></div></div>
-<div class="sc"><div id="sh"><div class="es">Ouvre ton répertoire via <b>📥 Importer</b>, scanne via <b>📷 Photo IA</b> ou crée via <b>📝 Créer grille</b>.<br><small style="color:#64748b" id="ofs">Mise en cache hors-ligne...</small></div></div></div>
+<div class="eb"><span>✏ Édition</span><div class="eb-btns"><button style="background:#1e3a5f" onpointerdown="hld(event,()=>cT(-1))">- ½</button><span id="esd" style="font-weight:800;min-width:26px;text-align:center">0</span><button style="background:#1e3a5f" onpointerdown="hld(event,()=>cT(1))">+ ½</button><button style="background:#1e3a5f" onclick="tA()"># / b</button><button style="background:#334155" onpointerdown="hld(event,()=>cF(-.08))">A-</button><button style="background:#334155" onpointerdown="hld(event,()=>cF(.08))">A+</button><button style="background:#0f766e" onclick="openRawEditor()">📝 Texte brut</button><button style="background:#475569" onpointerdown="hld(event,()=>cH(-8))">H-</button><button style="background:#475569" onpointerdown="hld(event,()=>cH(8))">H+</button><button id="ghb" style="background:#2563eb" onclick="pushToGitHub()">☁ GitHub</button><button style="background:#64748b" onclick="archiveCurrent()">🗑 Mettre à la corbeille</button><button id="sv" onclick="sM()">💾 Sauver</button><button style="background:#d97706" onclick="rE()">Réinitialiser</button><button style="background:#dc2626" onclick="tE()">✕</button></div></div>
+<div class="sc"><div id="sh"><div class="es">Ouvre ton répertoire via <b>📥 Importer</b>, scanne via <b>📷 Photo IA</b> ou crée via <b>✨ Mode Creator</b>.<br><small style="color:#64748b" id="ofs">Mise en cache hors-ligne...</small></div></div></div>
 <div id="impmd" class="mb"><div class="mc"><h3>📥 Ajouter des grilles</h3><p style="font-size:14px;color:#475569;margin:8px 0 14px">Seuls les fichiers <b>.gri</b>, <b>.pdf</b> et <b>.txt</b> seront ajoutés à ta bibliothèque existante.</p><div style="display:flex;flex-direction:column;gap:10px"><label class="fl" for="fo" style="background:#2563eb;justify-content:center" onclick="impmd.classList.remove('open')">📁 Importer un dossier complet</label><input type="file" id="fo" webkitdirectory directory multiple><label class="fl" for="ff2" style="background:#0284c7;justify-content:center" onclick="impmd.classList.remove('open')">📄 Choisir un ou plusieurs fichiers</label><input type="file" id="ff2" accept=".gri,.pdf,.txt" multiple></div><div style="display:flex;justify-content:flex-end;margin-top:14px"><button style="background:#64748b" onclick="impmd.classList.remove('open')">Fermer</button></div></div></div>
-<div id="rawmd" class="mb"><div class="mc" style="max-width:560px"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px"><h3>📝 Éditeur texte brut</h3><select class="tsel tsel-sync" onchange="setTextPx(this.value)" title="Taille du texte libre"><option value="12">Texte 12</option><option value="14">Texte 14</option><option value="15" selected>Texte 15</option><option value="18">Texte 18</option><option value="21">Texte 21</option><option value="24">Texte 24</option><option value="28">Texte 28</option></select></div><input id="rawti" class="sl-in" placeholder="Titre du morceau"><textarea id="rawtxt" rows="10" style="width:100%;padding:10px;font-size:16px;font-weight:700;border:2px solid var(--b);border-radius:8px;font-family:monospace"></textarea><div style="font-size:12px;color:#64748b;margin-top:4px">Grille : <code>C | A- | F | G7 | ×2</code> &nbsp;|&nbsp; Texte libre ou section : ligne sans <code>|</code></div><div style="display:flex;justify-content:flex-end;gap:10px;margin-top:10px"><button style="background:#94a3b8" onclick="rawmd.classList.remove('open')">Annuler</button><button style="background:#16a34a" onclick="applyRawEditor()">✓ Appliquer</button></div></div></div>
+<div id="rawmd" class="mb"><div class="mc" style="max-width:560px"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px"><h3>📝 Éditeur texte brut</h3><select class="tsel" onchange="applyWordSize('rawtxt',this.value);this.value=''" title="Surligne un mot puis choisis la taille"><option value="">Taille sélection...</option><option value="12">12 px</option><option value="15">15 px</option><option value="18">18 px</option><option value="22">22 px</option><option value="26">26 px</option><option value="32">32 px</option></select></div><input id="rawti" class="sl-in" placeholder="Titre du morceau"><textarea id="rawtxt" rows="10" style="width:100%;padding:10px;font-size:16px;font-weight:700;border:2px solid var(--b);border-radius:8px;font-family:monospace"></textarea><div style="font-size:12px;color:#64748b;margin-top:4px">Surligne un mot/texte et choisis sa taille ci-dessus (ex: <code>[24:Refrain]</code>)</div><div style="display:flex;justify-content:flex-end;gap:10px;margin-top:10px"><button style="background:#94a3b8" onclick="rawmd.classList.remove('open')">Annuler</button><button style="background:#16a34a" onclick="applyRawEditor()">✓ Appliquer</button></div></div></div>
 <div id="syncmd" class="mb"><div class="mc" style="max-width:560px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px"><h3>🔄 Synchro GitHub</h3><button id="syncdlall" style="background:#0284c7;min-height:38px;padding:6px 10px;font-size:14px;display:none" onclick="downloadMissingFromGH()">⬇ Tout télécharger</button></div><div id="syncstatus" style="font-size:14px;color:#475569;margin-bottom:8px">Analyse...</div><div id="synclists" style="flex:1;overflow-y:auto;max-height:54vh"></div><div style="display:flex;justify-content:space-between;gap:8px;margin-top:10px"><button style="background:#475569;font-size:14px;min-height:40px" onclick="openArch()">🗑 Corbeille</button><button style="background:#64748b" onclick="syncmd.classList.remove('open')">Fermer</button></div></div></div>
 <div id="md" class="mb"><div class="mc"><h3>Corriger / Ajouter</h3><input id="ei"><div class="ch"><button class="cb" onclick="aC('%')">%</button><button class="cb" onclick="aC('-')">-</button><button class="cb" onclick="aC('7')">7</button><button class="cb" onclick="aC('M7')">M7</button><button class="cb" onclick="aC('-7')">-7</button><button class="cb" onclick="aC('°')">°</button><button class="cb" onclick="aC('#')">#</button><button class="cb" onclick="aC('b')">b</button><button class="cb" onclick="aC('/')">/</button><button class="cb" onclick="ei.value=''">Effacer</button></div><div style="display:flex;justify-content:flex-end;gap:10px"><button style="background:#94a3b8" onclick="md.classList.remove('open')">Annuler</button><button style="background:#2563eb" onclick="sE()">Valider</button></div></div></div>
 <div id="slmd" class="mb"><div class="mc" style="max-width:520px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:6px"><h3 style="flex:1">📋 Setlists & Corbeille</h3><button style="background:#475569;min-height:40px;padding:6px 10px;font-size:14px" onclick="openArch()">🗑 Corbeille (<span id="arccnt">0</span>)</button><button style="background:#16a34a;min-height:40px;padding:6px 12px;font-size:15px" onclick="createSL()">+ Liste</button></div><div id="sltabs" class="sl-tabs"></div><div id="slmeta" style="display:flex;gap:8px;align-items:center;margin-bottom:4px"></div><div id="sllist" class="sl-list"></div><div style="display:flex;justify-content:space-between;gap:10px;margin-top:8px"><button id="slplay" style="background:#2563eb;flex:1" onclick="startSL()">▶ Lancer cette setlist</button><button style="background:#64748b" onclick="slmd.classList.remove('open')">Fermer</button></div></div></div>
 <div id="armd" class="mb"><div class="mc" style="max-width:560px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;flex-wrap:wrap"><h3>🗑 Corbeille & Tri</h3><div style="display:flex;gap:6px"><button id="scanbtn" style="background:#2563eb;min-height:38px;padding:6px 10px;font-size:14px" onclick="scanLibrary()">🔍 Trier</button><button style="background:#dc2626;min-height:38px;padding:6px 10px;font-size:14px" onclick="emptyTrash()">🗑 Vider corbeille</button></div></div><div id="scanbox" style="display:none;background:#fef3c7;border:1px solid #f59e0b;border-radius:10px;padding:10px;margin-bottom:8px"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px"><b id="scantitle" style="color:#92400e;font-size:14px">Analyse...</b><button id="scanall" style="display:none;background:#dc2626;min-height:36px;padding:4px 10px;font-size:13px" onclick="archiveAllDetected()">🗑 Tout jeter</button></div><div id="scanlist" style="max-height:24vh;overflow-y:auto"></div></div><div id="arlist" class="sl-list"></div><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap"><button id="expzip" style="background:#16a34a;font-size:15px;flex:1" onclick="exportCleanZip()">💾 Exporter propre (.zip)</button><button style="background:#64748b" onclick="armd.classList.remove('open')">Fermer</button></div></div></div>
 <div id="cammd" class="mb"><div class="mc" style="max-width:540px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px"><h3>📷 Scanner une grille (IA)</h3><button style="background:#475569;min-height:38px;padding:6px 10px;font-size:13px" onclick="setApiKey()">⚙ Clé IA</button></div><div id="camstatus" style="font-size:14px;color:#475569;margin-bottom:8px"></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><button type="button" style="background:#2563eb;flex:1" onclick="camfi.click()">📸 Prendre une photo</button><button type="button" style="background:#0284c7;flex:1" onclick="galfi.click()">🖼 Galerie</button></div><input type="file" id="camfi" accept="image/*" capture="environment"><input type="file" id="galfi" accept="image/jpeg,image/png,image/webp"><div id="camres" style="display:none;flex-direction:column;gap:8px"><input id="camti" class="sl-in" placeholder="Titre du morceau"><textarea id="camtxt" rows="7" style="width:100%;padding:10px;font-size:16px;font-weight:700;border:2px solid var(--b);border-radius:8px;font-family:monospace"></textarea><button style="background:#16a34a" onclick="previewPhotoGrid()">👁 Prévisualiser la grille</button></div><div style="display:flex;justify-content:flex-end;margin-top:8px"><button style="background:#64748b" onclick="cammd.classList.remove('open')">Fermer</button></div></div></div>
-<div id="newmd" class="mb"><div class="mc" style="max-width:540px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px"><h3>📝 Créer une grille</h3><select class="tsel tsel-sync" onchange="setTextPx(this.value)" title="Taille du texte libre"><option value="12">Texte 12</option><option value="14">Texte 14</option><option value="15" selected>Texte 15</option><option value="18">Texte 18</option><option value="21">Texte 21</option><option value="24">Texte 24</option><option value="28">Texte 28</option></select></div><input id="newti" class="sl-in" placeholder="Titre du morceau"><div class="ch"><button type="button" class="cb" onclick="insNew('C')">C</button><button type="button" class="cb" onclick="insNew('D')">D</button><button type="button" class="cb" onclick="insNew('E')">E</button><button type="button" class="cb" onclick="insNew('F')">F</button><button type="button" class="cb" onclick="insNew('G')">G</button><button type="button" class="cb" onclick="insNew('A')">A</button><button type="button" class="cb" onclick="insNew('B')">B</button><button type="button" class="cb" onclick="insNew('#')">#</button><button type="button" class="cb" onclick="insNew('b')">b</button><button type="button" class="cb" onclick="insNew('-')">-</button><button type="button" class="cb" onclick="insNew('7')">7</button><button type="button" class="cb" onclick="insNew('M7')">M7</button><button type="button" class="cb" onclick="insNew('%')">%</button><button type="button" class="cb" onclick="insNew(' | ')">|</button></div><textarea id="newtxt" rows="7" style="width:100%;padding:10px;font-size:16px;font-weight:700;border:2px solid var(--b);border-radius:8px;font-family:monospace"></textarea><div style="display:flex;justify-content:flex-end;gap:10px;margin-top:8px"><button style="background:#64748b" onclick="newmd.classList.remove('open')">Annuler</button><button style="background:#16a34a" onclick="previewManualGrid()">👁 Prévisualiser la grille</button></div></div></div>
+<div id="newmd" class="mb"><div class="mc" style="max-width:560px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;gap:8px"><h3>✨ Mode Creator</h3><select class="tsel" onchange="applyWordSize('newtxt',this.value);this.value=''" title="Surligne un mot puis choisis la taille"><option value="">Taille sélection...</option><option value="12">12 px</option><option value="15">15 px</option><option value="18">18 px</option><option value="22">22 px</option><option value="26">26 px</option><option value="32">32 px</option></select></div><input id="newti" class="sl-in" placeholder="Titre du morceau"><div class="ch"><button type="button" class="cb" style="background:#0f766e;color:#fff;font-size:18px;padding:8px 14px" onclick="insNew(' | ')">| (Barre)</button><button type="button" class="cb" style="background:#334155;color:#fff" onclick="insNew('\n')">↵ Ligne</button><button type="button" class="cb" onclick="insNew('C')">C</button><button type="button" class="cb" onclick="insNew('D')">D</button><button type="button" class="cb" onclick="insNew('E')">E</button><button type="button" class="cb" onclick="insNew('F')">F</button><button type="button" class="cb" onclick="insNew('G')">G</button><button type="button" class="cb" onclick="insNew('A')">A</button><button type="button" class="cb" onclick="insNew('B')">B</button><button type="button" class="cb" onclick="insNew('#')">#</button><button type="button" class="cb" onclick="insNew('b')">b</button><button type="button" class="cb" onclick="insNew('-')">-</button><button type="button" class="cb" onclick="insNew('7')">7</button><button type="button" class="cb" onclick="insNew('M7')">M7</button><button type="button" class="cb" onclick="insNew('%')">%</button></div><textarea id="newtxt" rows="8" style="width:100%;padding:10px;font-size:16px;font-weight:700;border:2px solid var(--b);border-radius:8px;font-family:monospace"></textarea><div style="display:flex;justify-content:flex-end;gap:10px;margin-top:8px"><button style="background:#64748b" onclick="closeCreatorModal()">Annuler</button><button style="background:#2563eb" onclick="previewCreatorGrid()">👁 Aperçu grille</button></div></div></div>
 <script>const sd={textContent:''},ab={textContent:''};
 if('serviceWorker' in navigator && location.protocol.startsWith('http')){
-  const swCode="const C='mg-offline-v27';self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.add(self.registration.scope)));self.skipWaiting()});self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(caches.match(e.request,{ignoreSearch:true}).then(r=>r||fetch(e.request).then(res=>{if(res&&res.status===200){const cl=res.clone();caches.open(C).then(c=>c.put(e.request,cl))}return res}).catch(()=>caches.match(self.registration.scope))))});";
+  const swCode="const C='mg-offline-v28';self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.add(self.registration.scope)));self.skipWaiting()});self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(caches.match(e.request,{ignoreSearch:true}).then(r=>r||fetch(e.request).then(res=>{if(res&&res.status===200){const cl=res.clone();caches.open(C).then(c=>c.put(e.request,cl))}return res}).catch(()=>caches.match(self.registration.scope))))});";
   navigator.serviceWorker.register(URL.createObjectURL(new Blob([swCode],{type:'application/javascript'}))).then(()=>{const el=document.getElementById('ofs');if(el)el.textContent='✓ Application enregistrée pour fonctionner 100 % hors-ligne !'}).catch(()=>{});
 }
-let sm=0,fl=0,fs=1,tpx=15,chH=56,em=0,cm=null,fn='',curId='',gs=null,ps=null,allFiles=[],ff=[],cb=null,dirty=0,wl=null,ht=null,hi=null,dbInst=null,curFolderName='',detectedBad=[];
+let sm=0,fl=0,fs=1,gw=100,chH=56,em=0,cm=null,fn='',curId='',gs=null,ps=null,allFiles=[],ff=[],cb=null,dirty=0,wl=null,ht=null,hi=null,dbInst=null,curFolderName='',detectedBad=[],creatorMode=0;
 let slData={lists:{'Concert 1':[]},active:'Concert 1',playing:null,pos:0};
 let archivedSet=new Set();
+function showToast(msg){
+  const el=document.getElementById('toast');if(!el)return;
+  el.textContent=msg;el.style.display='block';
+  clearTimeout(el._t);el._t=setTimeout(()=>el.style.display='none',2600);
+}
 function loadSLData(){
   try{const r=localStorage.getItem('mg_setlists');if(r){const d=JSON.parse(r);if(d&&d.lists&&Object.keys(d.lists).length)slData={lists:d.lists,active:d.active&&d.lists[d.active]?d.active:Object.keys(d.lists)[0],playing:null,pos:0}}}catch(e){}
   try{const a=localStorage.getItem('mg_archived');if(a)archivedSet=new Set(JSON.parse(a))}catch(e){}
@@ -51,21 +61,44 @@ const CR=new RegExp('^([A-G][#b]?)\\s*((?:[-mM+°øΔ^]|maj|min|dim|aug|sus|add|
 const isC=t=>{const x=nm(t);return x&&x!=='%'&&x.toUpperCase()!=='NC'&&x.toUpperCase()!=='N.C.'&&!NR.test(x)&&CR.test(x)},tN=(n,d)=>{const x=nm(n);if(!(x in NI))return n;let i=(NI[x]+d)%12;if(i<0)i+=12;return fl?NF[i]:NS[i]},tB=(t,d)=>{const x=nm(t),m=x.match(CR);return m?tN(m[1],d)+(m[2]||'').replace(/\/([A-G][#b]?)/g,(_,b)=>'/'+tN(b,d))+(m[3]||''):t},tC=t=>tB(t,sm);
 const rA=()=>{if(cm==='gri')rG();else if(cm==='pdf')rS()};
 
+function formatRichText(raw){
+  return ex(raw).replace(/\[(\d+):([^\]]+)\]/g,(_,sz,txt)=>'<span style="font-size:'+sz+'px;font-style:normal">'+txt+'</span>');
+}
+function applyWordSize(textareaId,sz){
+  if(!sz)return;
+  const el=document.getElementById(textareaId);if(!el)return;
+  const s=el.selectionStart,e=el.selectionEnd;
+  if(s===e){showToast("Surligne d'abord un mot ou une phrase !");return;}
+  const sel=el.value.slice(s,e).replace(/^\[\d+:|\]$/g,'');
+  const rep='['+sz+':'+sel+']';
+  el.value=el.value.slice(0,s)+rep+el.value.slice(e);
+  el.focus();el.selectionStart=s;el.selectionEnd=s+rep.length;
+}
 function openCam(){
   const k=localStorage.getItem('mg_gemini_key');
   if(!navigator.onLine){
-    camstatus.innerHTML='🔴 <b>Hors-ligne :</b> une connexion Internet est nécessaire pour l\'analyse photo IA. Utilise <b>📝 Créer grille</b> depuis l\'accueil.';
+    camstatus.innerHTML='🔴 <b>Hors-ligne :</b> connexion Internet requise pour Photo IA. Utilise <b>✨ Mode Creator</b>.';
   }else if(!k){
-    camstatus.innerHTML='🟠 <b>Clé IA manquante :</b> clique sur <b>⚙ Clé IA</b> en haut à droite pour coller ta clé Gemini.';
+    camstatus.innerHTML='🟠 <b>Clé IA manquante :</b> clique sur <b>⚙ Clé IA</b> pour coller ta clé Gemini.';
   }else{
-    camstatus.innerHTML='🟢 <b>Photo IA prête :</b> prends une photo ou choisis une image de grille.';
+    camstatus.innerHTML='🟢 <b>Photo IA prête :</b> prends une photo ou choisis une image.';
   }
   camres.style.display='none';
   cammd.classList.add('open');
 }
-function openNewGrid(){
-  newti.value='Nouvelle Grille';
-  newtxt.value='[COUPLET]\nC | A- | F | G7 | ×2\n[REFRAIN]\nF | G | C | A- | Fin';
+function openCreator(keepExisting){
+  if(!keepExisting){
+    newti.value='Nouvelle Grille';
+    newtxt.value='[COUPLET]\nC | A- | F | G7 | ×2\n[REFRAIN]\nF | G | C | A- | Fin';
+  }
+  newmd.classList.add('open');
+}
+function closeCreatorModal(){
+  newmd.classList.remove('open');
+}
+function backToCreator(){
+  newti.value=gs?gs.ti:newti.value;
+  newtxt.value=gs?gridToRawText(gs):newtxt.value;
   newmd.classList.add('open');
 }
 function insNew(t){
@@ -99,7 +132,7 @@ async function handlePhotoInput(e){
   camres.style.display='none';
   const k=localStorage.getItem('mg_gemini_key');
   if(!navigator.onLine||!k){
-    alert(!navigator.onLine?"Connexion Internet requise pour l'analyse photo IA. Utilise 📝 Créer grille en mode hors-ligne.":"Configure d'abord ta clé IA via ⚙ Clé IA.");
+    alert(!navigator.onLine?"Connexion Internet requise pour Photo IA.":"Configure d'abord ta clé IA via ⚙ Clé IA.");
     e.target.value='';return;
   }
   try{
@@ -125,7 +158,7 @@ async function handlePhotoInput(e){
     const cleanBody=body.map(l=>l.replace(/\b([A-G][#b]?)\s*(?:min|m)-?(?=\d|\/|\s|\||$)/g,'$1-'));
     camti.value=title;
     camtxt.value=cleanBody.join('\n');
-    camstatus.innerHTML='✓ <b>Grille reconnue par l\'IA !</b> Vérifie et clique sur <b>Prévisualiser la grille</b> (elle ne sera enregistrée que quand tu cliqueras sur 💾 Sauver) :';
+    camstatus.innerHTML='✓ <b>Grille reconnue !</b> Vérifie et clique sur <b>Prévisualiser la grille</b> :';
     camres.style.display='flex';
   }catch(apiErr){
     camstatus.innerHTML='<span style="color:#dc2626">Erreur IA : '+ex(apiErr.message)+'</span>';
@@ -141,7 +174,7 @@ function parseTextGrid(raw,fallbackTitle){
     const l=line.trim();if(!l)return;
     if(!l.includes('|')){
       if(curSec.length){st.push(curTitle);sections.push(curSec);curSec=[];}
-      curTitle=l.replace(/^\[|\]$/g,'').trim();
+      curTitle=(l.startsWith('[')&&l.endsWith(']')&&!/^\[\d+:/.test(l))?l.slice(1,-1).trim():l;
       return;
     }
     const parts=l.replace(/^\|/,'').split('|').map(c=>c.trim());
@@ -160,7 +193,7 @@ function parseTextGrid(raw,fallbackTitle){
   if(curSec.length){st.push(curTitle);sections.push(curSec);}
   return{ti:fallbackTitle,co:'',df:false,st,sections,notes};
 }
-function openDraftGrid(rawTitle,rawContent){
+function openDraftGrid(rawTitle,rawContent,fromCreator){
   const title=cleanTitle(rawTitle)||'Nouvelle Grille';
   const content=rawContent.trim();
   if(!content){alert("La grille est vide.");return;}
@@ -170,18 +203,25 @@ function openDraftGrid(rawTitle,rawContent){
   sm=0;fl=false;
   fsd.textContent='0';esd.textContent='0';fab.textContent='#';
   gs=parseTextGrid(content,title);
+  creatorMode=fromCreator?1:0;
   document.body.classList.add('has-score');
+  document.body.classList.toggle('is-creator',!!creatorMode);
   updateFavBtn();updateSLBar();
   rG();
   setDirty(1);
 }
 function previewPhotoGrid(){
   cammd.classList.remove('open');
-  openDraftGrid(camti.value,camtxt.value);
+  openDraftGrid(camti.value,camtxt.value,false);
 }
-function previewManualGrid(){
+function previewCreatorGrid(){
   newmd.classList.remove('open');
-  openDraftGrid(newti.value,newtxt.value);
+  openDraftGrid(newti.value,newtxt.value,true);
+}
+async function validateCreatorGrid(){
+  await sM();
+  creatorMode=0;
+  document.body.classList.remove('is-creator');
 }
 function archiveCurrent(){
   if(!curId){alert("Ouvre d'abord une partition.");return;}
@@ -198,9 +238,10 @@ function archiveCurrent(){
     saveSLData();
   }
   if(slData.playing)exitSL();
-  dirty=0;
+  dirty=0;creatorMode=0;
   closeScore();
   refreshVisibleList();
+  showToast("🗑 Mis à la corbeille");
 }
 function restoreArchived(id){
   archivedSet.delete(id);
@@ -227,7 +268,7 @@ async function deleteLocalForever(id,refreshSync){
 }
 async function emptyTrash(){
   const archIds=Array.from(archivedSet);
-  if(!archIds.length){alert("La corbeille est déjà vide.");return;}
+  if(!archIds.length){showToast("La corbeille est déjà vide.");return;}
   if(!confirm("Vider définitivement les "+archIds.length+" partition(s) de la corbeille ?"))return;
   const db=await openDB();
   allFiles=allFiles.filter(x=>!archivedSet.has(x.id));
@@ -242,7 +283,7 @@ async function emptyTrash(){
   saveArchived();
   refreshVisibleList();
   renderArchModal();
-  alert("✓ Corbeille vidée !");
+  showToast("✓ Corbeille vidée !");
 }
 function openArch(){
   renderArchModal();
@@ -268,8 +309,8 @@ function updateFavBtn(){
   favb.classList.toggle('active',!!inList);
 }
 function toggleCurInSL(){
-  if(!curId){alert("Ouvre d'abord une partition.");return;}
-  if(curId.startsWith('draft_')){alert("Clique d'abord sur 💾 Sauver avant d'ajouter cette grille à une setlist.");return;}
+  if(!curId){showToast("Ouvre d'abord une partition.");return;}
+  if(curId.startsWith('draft_')){showToast("Valide/sauvegarde d'abord cette grille !");return;}
   toggleItemInSL(curId);
 }
 function toggleItemInSL(id){
@@ -308,7 +349,7 @@ function navSL(dir){
   if(np<0||np>=list.length)return;
   const targetId=list[np];
   const idx=ff.findIndex(x=>x.id===targetId);
-  if(idx===-1){alert("Ce morceau est dans la corbeille ou introuvable.");return;}
+  if(idx===-1){showToast("Morceau dans la corbeille ou introuvable.");return;}
   slData.pos=np;
   sS(idx,true);
 }
@@ -341,7 +382,7 @@ function renameSL(){
 }
 function deleteSL(){
   const names=Object.keys(slData.lists);
-  if(names.length<=1){alert("Il faut garder au moins une setlist.");return;}
+  if(names.length<=1){showToast("Il faut garder au moins une setlist.");return;}
   if(!confirm("Supprimer la setlist « "+slData.active+" » ?"))return;
   const delN=slData.active;
   delete slData.lists[delN];
@@ -363,13 +404,13 @@ function removeSLItem(i){
 }
 function startSL(startPos){
   const list=slData.lists[slData.active]||[];
-  if(!list.length){alert("Cette setlist est vide.");return;}
+  if(!list.length){showToast("Cette setlist est vide.");return;}
   slData.playing=slData.active;
   slData.pos=typeof startPos==='number'?startPos:0;
   const idx=ff.findIndex(x=>x.id===list[slData.pos]);
   slmd.classList.remove('open');
   if(idx!==-1)sS(idx,true);
-  else alert("Morceau introuvable ou dans la corbeille.");
+  else showToast("Morceau introuvable ou dans la corbeille.");
 }
 function renderSLModal(){
   arccnt.textContent=archivedSet.size;
@@ -388,14 +429,23 @@ function renderSLModal(){
     return '<div class="sl-row'+(id===curId?' cur':'')+'"><span class="sl-row-n" onclick="startSL('+i+')">'+(i+1)+'. '+ex(label)+'</span><div class="sl-act"><button onclick="moveSLItem('+i+',-1)">▲</button><button onclick="moveSLItem('+i+',1)">▼</button><button class="del" onclick="removeSLItem('+i+')">✕</button></div></div>';
   }).join('');
 }
-function closeScore(){if(dirty&&!confirm("Des modifications n'ont pas été sauvegardées. Fermer quand même ?"))return;cm=null;gs=null;ps=null;fn='';curId='';sm=0;fsd.textContent='0';esd.textContent='0';setDirty(0);updateFavBtn();document.body.classList.remove('has-score');if(em)tE();if(document.body.classList.contains('fs'))document.body.classList.remove('fs');if(document.body.classList.contains('prev-a4'))document.body.classList.remove('prev-a4');si.value='';sh.innerHTML=ff.length?'<div class="es"><b>'+ff.length+' morceaux en mémoire !</b><br>Choisis un titre dans la recherche ci-dessus ou ouvre tes <b>📋 Setlists</b>.</div>':'<div class="es">Ouvre ton répertoire via <b>📥 Importer</b>, scanne via <b>📷 Photo IA</b> ou crée via <b>📝 Créer grille</b>.</div>';if(ff.length)uSR(1)}
+function closeScore(){
+  if((dirty||creatorMode||String(curId).startsWith('draft_'))&&!confirm("Cette grille n'a pas été sauvegardée. Fermer et perdre les modifications ?"))return;
+  cm=null;gs=null;ps=null;fn='';curId='';sm=0;creatorMode=0;
+  fsd.textContent='0';esd.textContent='0';setDirty(0);updateFavBtn();
+  document.body.classList.remove('has-score','is-creator','fs','prev-a4');
+  if(em)tE();
+  si.value='';
+  sh.innerHTML=ff.length?'<div class="es"><b>'+ff.length+' morceaux en mémoire !</b><br>Choisis un titre dans la recherche ci-dessus ou ouvre tes <b>📋 Setlists</b>.</div>':'<div class="es">Ouvre ton répertoire via <b>📥 Importer</b>, scanne via <b>📷 Photo IA</b> ou crée via <b>✨ Mode Creator</b>.</div>';
+  if(ff.length)uSR(1);
+}
 function fitG(){if(cm!=='gri')return;const gcs=sh.querySelectorAll('.gc');gcs.forEach(c=>c.style.minHeight='')}
 function setDirty(v){dirty=v;sv.classList.toggle('dirty',!!v);sv.textContent=v?'💾 Sauver *':'💾 Sauver'}
 function cT(d){sm+=d;if(sm>11)sm-=12;if(sm<-11)sm+=12;const txt=(sm>0?'+':'')+sm;fsd.textContent=txt;esd.textContent=txt;rA()}
 function tA(){fl=!fl;const txt=fl?'b':'#';fab.textContent=txt;rA()}
-function cF(d){fs=Math.min(1.8,Math.max(.6,+(fs+d).toFixed(2)));document.documentElement.style.setProperty('--s',fs);const el=document.getElementById('prfval');if(el)el.textContent='A '+Math.round(fs*100)+'%';if(cm==='pdf')rS()}
-function cH(d){chH=Math.min(110,Math.max(22,chH+d));document.documentElement.style.setProperty('--h',chH+'px');document.documentElement.style.setProperty('--hr',chH/56);const el=document.getElementById('prhval');if(el)el.textContent='H '+Math.round((chH/56)*100)+'%'}
-function setTextPx(val){tpx=parseInt(val,10)||15;document.documentElement.style.setProperty('--tpx',tpx+'px');document.querySelectorAll('.tsel-sync').forEach(s=>s.value=String(tpx))}
+function cF(d){fs=Math.min(3.5,Math.max(.5,+(fs+d).toFixed(2)));document.documentElement.style.setProperty('--s',fs);const el=document.getElementById('prfval');if(el)el.textContent='A '+Math.round(fs*100)+'%';if(cm==='pdf')rS()}
+function cH(d){chH=Math.min(240,Math.max(20,chH+d));document.documentElement.style.setProperty('--h',chH+'px');const el=document.getElementById('prhval');if(el)el.textContent='H '+Math.round((chH/56)*100)+'%'}
+function cW(d){gw=Math.min(100,Math.max(40,gw+d));document.documentElement.style.setProperty('--gw',gw+'%');const el=document.getElementById('prwval');if(el)el.textContent='L '+gw+'%'}
 function tE(){em=!em;document.body.classList.toggle('em',em);eb.classList.toggle('active',em);if(cm==='gri')rG()}
 function oM(v,f){cb=f;ei.value=v;md.classList.add('open');setTimeout(()=>{ei.focus();ei.select()},50)}
 function aC(t){ei.value+=t;ei.focus()}
@@ -403,7 +453,7 @@ function sE(){if(cb){cb(nm(ei.value));setDirty(1)}md.classList.remove('open');rA
 ei.onkeydown=e=>{if(e.key==='Enter')sE();if(e.key==='Escape')md.classList.remove('open')};
 const sL=()=>{if(!fn)return;try{if(cm==='gri'&&gs){const o={c:{},n:gs.notes||{},ti:gs.ti,st:gs.st};gs.sections.forEach((s,i)=>s.forEach((c,j)=>{if(c.co!==undefined)o.c[i+'_'+j]=c.co}));localStorage.setItem('mg_'+fn,JSON.stringify(o))}else if(cm==='pdf'&&ps){const o={};ps.texts.forEach((t,i)=>{if(t.ce)o[i]=t.text});localStorage.setItem('mg_'+fn,JSON.stringify({o}))}}catch(e){}};
 async function sM(){
-  if(!fn){alert("Ouvre d'abord une partition.");return}
+  if(!fn){showToast("Ouvre d'abord une partition.");return}
   if(cm==='gri'&&gs&&curId&&curId.startsWith('draft_')){
     const newTi=cleanTitle(gs.ti)||'Nouvelle Grille';
     const txt=gridToRawText(gs);
@@ -415,11 +465,13 @@ async function sM(){
     const meta={id:newId,name:newName,ext:'txt',cn:newTi,nn:newTi.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()};
     allFiles.push(meta);
     await new Promise(res=>{const tx=db.transaction('folder','readwrite');tx.objectStore('folder').put(allFiles,'index');tx.oncomplete=res});
-    curId=newId;fn=newName;
+    curId=newId;fn=newName;creatorMode=0;
+    document.body.classList.remove('is-creator');
     refreshVisibleList();
     updateFavBtn();
     sL();
-    setDirty(0);sv.textContent='✓ Ajouté & Sauvé';setTimeout(()=>{if(!dirty)sv.textContent='💾 Sauver'},1600);
+    setDirty(0);sv.textContent='✓ Créée & Sauvée';showToast('✓ Grille enregistrée dans ta bibliothèque !');
+    setTimeout(()=>{if(!dirty)sv.textContent='💾 Sauver'},1600);
     return;
   }
   sL();
@@ -437,7 +489,8 @@ async function sM(){
       refreshVisibleList();
     }
   }
-  setDirty(0);sv.textContent='✓ Enregistré';setTimeout(()=>{if(!dirty)sv.textContent='💾 Sauver'},1400);
+  setDirty(0);sv.textContent='✓ Enregistré';showToast('✓ Modifications enregistrées');
+  setTimeout(()=>{if(!dirty)sv.textContent='💾 Sauver'},1400);
 }
 const lL=()=>{if(!fn)return;try{const r=localStorage.getItem('mg_'+fn);if(!r)return;const d=JSON.parse(r);if(cm==='gri'&&gs){const cMap=d.c||d;for(const k in cMap){const[i,j]=k.split('_').map(Number);if(gs.sections[i]&&gs.sections[i][j])gs.sections[i][j].co=cMap[k]}if(d.n)gs.notes=d.n;if(d.ti)gs.ti=d.ti;if(Array.isArray(d.st))gs.st=d.st}else if(cm==='pdf'&&ps){const o=d.o||d;for(const k in o){const i=+k;if(ps.texts[i]){ps.texts[i].text=o[k];ps.texts[i].isChord=isC(o[k]);ps.texts[i].ce=1}}}}catch(e){}};
 function rE(){if(!fn)return;if(!confirm("Annuler toutes les modifications locales de cette partition ?"))return;localStorage.removeItem('mg_'+fn);setDirty(0);const idx=ff.findIndex(x=>x.id===curId);if(idx!==-1)pAF(ff[idx])}
@@ -445,9 +498,10 @@ function tFS(){document.body.classList.toggle('fs');setTimeout(fitG,80)}
 window.addEventListener('resize',fitG);
 
 function openPrintPreview(){
-  if(!curId){alert("Ouvre d'abord une partition.");return;}
+  if(!curId){showToast("Ouvre d'abord une partition.");return;}
   if(document.body.classList.contains('fs'))document.body.classList.remove('fs');
   const eh=document.getElementById('prhval');if(eh)eh.textContent='H '+Math.round((chH/56)*100)+'%';
+  const ew=document.getElementById('prwval');if(ew)ew.textContent='L '+gw+'%';
   const ef=document.getElementById('prfval');if(ef)ef.textContent='A '+Math.round(fs*100)+'%';
   document.body.classList.add('prev-a4');
 }
@@ -457,9 +511,23 @@ function closePrintPreview(){
 function fitOnePageA4(){
   if(cm!=='gri')return;
   const rows=sh.querySelectorAll('.gr').length;
+  const secs=sh.querySelectorAll('.gs,.gtxt').length;
   if(!rows)return;
-  const targetH=Math.min(72,Math.max(24,Math.floor((sh.clientHeight-95-(rows*14))/rows)));
+  const sheetH=sh.clientHeight||800;
+  const avail=sheetH-75-(secs*26)-(rows*8);
+  const targetH=Math.min(200,Math.max(22,Math.floor(avail/rows)));
   cH(targetH-chH);
+  cW(100-gw);
+}
+function launchNativePrint(){
+  const dyn=document.getElementById('printDyn');
+  const pHpx=Math.round(chH*1.32);
+  const pFpx=Math.round(22*fs);
+  const pSubPx=Math.round(17*fs);
+  if(dyn){
+    dyn.textContent='@media print{.gr{width:'+gw+'%!important}.gc{height:'+pHpx+'px!important;min-height:'+pHpx+'px!important;font-size:'+pFpx+'px!important}.gc.lc,.gc.sp .c1,.gc.sp .c2{font-size:'+pSubPx+'px!important}.gn{font-size:'+Math.round(14*fs)+'px!important}}';
+  }
+  setTimeout(()=>window.print(),80);
 }
 
 function gridToRawText(g){
@@ -477,7 +545,7 @@ function gridToRawText(g){
   return out.join('\n');
 }
 function openRawEditor(){
-  if(cm!=='gri'||!gs){alert("Éditeur texte disponible uniquement sur les grilles.");return;}
+  if(cm!=='gri'||!gs){showToast("Éditeur texte disponible uniquement sur les grilles.");return;}
   rawti.value=gs.ti||'';
   rawtxt.value=gridToRawText(gs);
   rawmd.classList.add('open');
@@ -588,7 +656,7 @@ async function downloadMissingFromGH(){
   await new Promise(res=>{const tx=db.transaction('folder','readwrite');tx.objectStore('folder').put(allFiles,'index');tx.oncomplete=res});
   renderIndexUI(allFiles,curFolderName||'Grilles');
   syncdlall.disabled=false;syncdlall.textContent='⬇ Tout télécharger';
-  alert('✓ '+ok+' grille(s) téléchargée(s) !');
+  showToast('✓ '+ok+' grille(s) téléchargée(s) !');
   openSyncModal();
 }
 async function deleteFromGitHub(fileName){
@@ -642,7 +710,7 @@ async function pushSpecificToGitHub(id){
     if(idxCat===-1)cat.push(entry);else cat[idxCat]=entry;
     cat.sort((a,b)=>a.cn.localeCompare(b.cn,'fr'));
     await put('catalogue.json',btoa(unescape(encodeURIComponent(JSON.stringify(cat)))),cData.sha);
-    alert("✓ Grille envoyée sur GitHub !");
+    showToast("✓ Grille envoyée sur GitHub !");
     if(syncmd.classList.contains('open'))openSyncModal();
   }catch(e){
     alert(e.message);
@@ -687,7 +755,7 @@ async function pushAllExtraToGitHub(){
     cat.sort((a,b)=>a.cn.localeCompare(b.cn,'fr'));
     const pCat=await fetch(api+'catalogue.json',{method:'PUT',headers:h,body:JSON.stringify({message:'Maj catalogue ('+ok+' grilles)',content:btoa(unescape(encodeURIComponent(JSON.stringify(cat)))),sha:cData.sha})});
     if(!pCat.ok)throw new Error("Erreur mise à jour catalogue.json");
-    alert('✓ '+ok+' grille(s) envoyée(s) sur GitHub !');
+    showToast('✓ '+ok+' grille(s) envoyée(s) sur GitHub !');
     openSyncModal();
   }catch(e){
     alert(e.message);
@@ -696,7 +764,7 @@ async function pushAllExtraToGitHub(){
   }
 }
 async function pushToGitHub(){
-  if(!curId){alert("Ouvre d'abord une grille.");return;}
+  if(!curId){showToast("Ouvre d'abord une grille.");return;}
   if(dirty||curId.startsWith('draft_'))await sM();
   await pushSpecificToGitHub(curId);
 }
@@ -751,7 +819,7 @@ function readSliceBuffer(file,bytes){
 }
 async function scanLibrary(){
   const visible=allFiles.filter(x=>!archivedSet.has(x.id));
-  if(!visible.length){alert("Aucune partition chargée.");return;}
+  if(!visible.length){showToast("Aucune partition chargée.");return;}
   scanbox.style.display='block';
   scanall.style.display='none';
   scanbtn.disabled=true;
@@ -821,7 +889,7 @@ function archiveAllDetected(){
 }
 async function exportCleanZip(){
   const valid=allFiles.filter(item=>!archivedSet.has(item.id));
-  if(!valid.length){alert("Aucun fichier valide à exporter.");return;}
+  if(!valid.length){showToast("Aucun fichier valide à exporter.");return;}
   const btn=expzip,oldTxt=btn.textContent;btn.disabled=true;
   try{
     const crcTable=new Uint32Array(256);
@@ -966,7 +1034,7 @@ async function applyFileList(items,folderName){
     tx.oncomplete=res;
   });
   renderIndexUI(indexList,folderName||curFolderName);
-  alert('✓ '+added+' nouveau(x) fichier(s) ajouté(s) à ta bibliothèque !');
+  showToast('✓ '+added+' nouveau(x) fichier(s) ajouté(s) !');
 }
 function lFL(raw){const first=raw[0];const folderName=(first&&first.webkitRelativePath)?first.webkitRelativePath.split('/')[0]:'';applyFileList(raw,folderName)}
 fo.onchange=e=>{lFL(Array.from(e.target.files));e.target.value=''};
@@ -987,7 +1055,8 @@ function uSR(all){
 si.oninput=()=>uSR(0);si.onfocus=si.onclick=()=>{uSR(1);si.select()};document.addEventListener('pointerdown',e=>{if(!sw.contains(e.target))sr.style.display='none'});function cS(){si.value='';uSR(1);si.focus()}
 function sS(i,fromSL){
   const x=ff[i];if(!x)return;
-  if(dirty&&!confirm("Des modifications n'ont pas été sauvegardées. Changer de morceau quand même ?"))return;
+  if((dirty||creatorMode||String(curId).startsWith('draft_'))&&!confirm("Des modifications n'ont pas été sauvegardées. Changer de morceau quand même ?"))return;
+  creatorMode=0;document.body.classList.remove('is-creator');
   if(!fromSL&&slData.playing){
     const list=slData.lists[slData.playing]||[];
     const p=list.indexOf(x.id);
@@ -1094,11 +1163,13 @@ function editRowNote(si,ri){if(!em||!gs)return;if(!gs.notes)gs.notes={};const k=
 function rG(){
   if(!gs)return;
   if(!gs.notes)gs.notes={};
-  let h='<div class="gh"><div class="gt" onclick="editTitle()">'+ex(gs.ti)+'</div><div class="gm"><span></span><span>'+(gs.co&&gs.co!=='Compositeur'?ex(gs.co):'')+'</span></div></div>';
+  let h='<div class="drag-r" id="dragr" title="Étirer largeur"></div><div class="drag-b" id="dragb" title="Étirer hauteur"></div>';
+  h+='<div class="gh"><div class="gt" onclick="editTitle()">'+ex(gs.ti)+'</div><div class="gm"><span></span><span>'+(gs.co&&gs.co!=='Compositeur'?ex(gs.co):'')+'</span></div></div>';
   gs.sections.forEach((s,i)=>{
     if(gs.st[i]||em){
-      const isFree=gs.st[i]&&!NR.test(gs.st[i].split(/\s+/)[0]);
-      h+='<div class="'+(isFree?'gtxt':'gs')+'" onclick="editSection('+i+')">'+(gs.st[i]?ex(gs.st[i]):(em?'+ Texte / Section':''))+'</div>';
+      const firstWord=(gs.st[i]||'').replace(/^\[\d+:/,'').split(/\s+/)[0];
+      const isFree=gs.st[i]&&!NR.test(firstWord);
+      h+='<div class="'+(isFree?'gtxt':'gs')+'" onclick="editSection('+i+')">'+(gs.st[i]?formatRichText(gs.st[i]):(em?'+ Texte / Section':''))+'</div>';
     }
     for(let r=0;r<s.length;r+=4){
       const ri=r/4,rowCells=s.slice(r,r+4),note=gs.notes[i+'_'+ri]||'';
@@ -1117,11 +1188,37 @@ function rG(){
       h+='</div>';
     }
   });
-  sh.innerHTML=h;fitG();
+  sh.innerHTML=h;fitG();bindA4DragHandles();
+}
+function bindA4DragHandles(){
+  const dr=document.getElementById('dragr'),db=document.getElementById('dragb');
+  if(dr)dr.onpointerdown=e=>{
+    e.preventDefault();const sx=e.clientX,sw0=gw,tot=sh.clientWidth||400;
+    const mv=ev=>{
+      const dx=ev.clientX-sx;
+      const nextW=Math.min(100,Math.max(40,sw0+Math.round((dx/tot)*100)));
+      cW(nextW-gw);
+    };
+    const up=()=>{document.removeEventListener('pointermove',mv);document.removeEventListener('pointerup',up);};
+    document.addEventListener('pointermove',mv);document.addEventListener('pointerup',up);
+  };
+  if(db)db.onpointerdown=e=>{
+    e.preventDefault();const sy=e.clientY,sh0=chH,fs0=fs,rows=Math.max(1,sh.querySelectorAll('.gr').length);
+    const mv=ev=>{
+      const dy=ev.clientY-sy;
+      const nextH=Math.min(240,Math.max(20,sh0+Math.round(dy/rows)));
+      cH(nextH-chH);
+      const ratio=nextH/sh0;
+      const nextFs=Math.min(3.5,Math.max(.5,+(fs0*Math.sqrt(ratio)).toFixed(2)));
+      cF(nextFs-fs);
+    };
+    const up=()=>{document.removeEventListener('pointermove',mv);document.removeEventListener('pointerup',up);};
+    document.addEventListener('pointermove',mv);document.addEventListener('pointerup',up);
+  };
 }
 
 function openExportMenu(){
-  if(!curId){alert("Ouvre d'abord une partition.");return;}
+  if(!curId){showToast("Ouvre d'abord une partition.");return;}
   let m=document.getElementById('expmd');
   if(!m){
     m=document.createElement('div');m.id='expmd';m.className='mb';
@@ -1132,11 +1229,11 @@ function openExportMenu(){
 }
 function exportAsJPG(){
   const m=document.getElementById('expmd');if(m)m.classList.remove('open');
-  if(!gs){alert("Export JPG disponible sur les grilles.");return;}
-  const W=1240,pad=56,noteW=120,gridW=W-pad*2-noteW-12,colW=gridW/4,rowH=Math.round(chH*1.45);
+  if(!gs){showToast("Export JPG disponible sur les grilles.");return;}
+  const W=1240,pad=56,noteW=120,gridW=Math.round((W-pad*2-noteW-12)*(gw/100)),colW=gridW/4,rowH=Math.round(chH*1.45);
   let H=pad+84;
   gs.sections.forEach((s,i)=>{
-    if(gs.st[i])H+=Math.round(tpx*1.9)+12;
+    if(gs.st[i])H+=36;
     H+=Math.ceil(s.length/4)*(rowH+12)+10;
   });
   H+=pad;
@@ -1149,12 +1246,13 @@ function exportAsJPG(){
   let y=pad+76;
   gs.sections.forEach((s,i)=>{
     if(gs.st[i]){
-      const isFree=!NR.test(gs.st[i].split(/\s+/)[0]);
+      const cleanSec=gs.st[i].replace(/\[(\d+):([^\]]+)\]/g,'$2');
+      const isFree=!NR.test(cleanSec.split(/\s+/)[0]);
       ctx.fillStyle=isFree?'#334155':'#1e3a5f';
-      ctx.font=(isFree?'italic 700 ':'800 ')+Math.round(tpx*1.45)+'px sans-serif';
+      ctx.font=(isFree?'italic 700 ':'800 ')+'22px sans-serif';
       ctx.textAlign='left';
-      ctx.fillText(isFree?gs.st[i]:gs.st[i].toUpperCase(),pad,y+Math.round(tpx*0.9));
-      y+=Math.round(tpx*1.9)+10;
+      ctx.fillText(isFree?cleanSec:cleanSec.toUpperCase(),pad,y+14);
+      y+=34;
     }
     for(let r=0;r<s.length;r+=4){
       const ri=r/4,rowCells=s.slice(r,r+4),note=(gs.notes&&gs.notes[i+'_'+ri])||'';
@@ -1207,13 +1305,6 @@ async function exportAsGriOrTxt(){
   a.download=(cleanTitle(gs?.ti)||'Grille')+'.txt';
   a.click();
 }
-(function(){
-  document.querySelectorAll('.only-score,.eb-btns').forEach(box=>{
-    const b=document.createElement('button');b.textContent='📤';b.title='Exporter (PDF / JPG / Grille)';b.onclick=openExportMenu;
-    if(box.classList.contains('eb-btns')){b.style.background='#0284c7';b.textContent='📤 Exporter';}
-    box.insertBefore(b,box.lastElementChild);
-  });
-})();
 
 async function infR(u){if(!('DecompressionStream' in window))return u;const d=new DecompressionStream('deflate-raw'),w=d.writable.getWriter();w.write(u);w.close();return new Uint8Array(await new Response(d.readable).arrayBuffer())}
 async function infB(u){if(!('DecompressionStream' in window))return u;try{const d=new DecompressionStream('deflate'),w=d.writable.getWriter();w.write(u);w.close();return new Uint8Array(await new Response(d.readable).arrayBuffer())}catch(e){return await infR(u)}}
