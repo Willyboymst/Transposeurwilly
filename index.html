@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,user-scalable=yes"><title>TransposeurWilly 32</title><style id="printDyn"></style><style>
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,user-scalable=yes"><title>TransposeurWilly 33</title><style id="printDyn"></style><style>
 :root{--s:1;--gw:100%;--h:56px;--bg:#e2e8f0;--c:#fff;--p:#1e3a5f;--a:#2563eb;--as:#dbeafe;--b:#cbd5e1;--e:#d97706}*{box-sizing:border-box;margin:0;padding:0}body{font-family:sans-serif;background:var(--bg);color:#0f172a;min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden;width:100%}.tb{background:var(--p);color:#fff;padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;box-shadow:0 3px 10px rgba(0,0,0,.2);touch-action:manipulation}.t{font-weight:800;font-size:19px;letter-spacing:.3px}.bg{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);padding:6px 8px;border-radius:12px;touch-action:manipulation;flex-wrap:wrap;max-width:100%}button,.fl{background:rgba(255,255,255,.22);color:#fff;border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:10px 14px;font-size:16px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;min-width:46px;touch-action:manipulation;user-select:none;-webkit-user-select:none}button:active,.fl:active{background:rgba(255,255,255,.45);transform:scale(.97)}button.active{background:var(--e);border-color:#fff}button:disabled{opacity:.35;pointer-events:none}#fsd{min-width:34px;text-align:center;font-weight:800;font-size:18px}select.tsel{background:#fff;color:#0f172a;border:1px solid var(--b);border-radius:8px;padding:6px 8px;font-size:15px;font-weight:800;min-height:40px;cursor:pointer}input[type=file]{position:fixed;left:-9999px;opacity:0}#sw{position:relative;flex:1 1 220px;max-width:460px}#si{width:100%;padding:12px 40px 12px 14px;border-radius:10px;border:none;font-size:18px;outline:none;background:#fff;color:#0f172a;min-height:46px}.cs{position:absolute;right:4px;top:3px;background:0 0;border:none;color:#64748b;padding:6px 10px;min-height:40px;min-width:40px}#sr{display:none;position:absolute;top:calc(100% + 6px);left:0;right:0;background:#fff;color:#0f172a;border:2px solid var(--b);border-radius:12px;box-shadow:0 12px 28px rgba(0,0,0,.28);max-height:58vh;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;z-index:999}.si{padding:11px 14px;border-bottom:1px solid #f1f5f9;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:18px;font-weight:600;cursor:pointer}.si:active,.si:hover{background:var(--as)}
 .only-score{display:none!important}body.has-score .only-score{display:flex!important}body.has-score .only-home{display:none!important}
 #toast{display:none;position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:2000;background:#0f172a;color:#fff;padding:12px 20px;border-radius:12px;font-size:16px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.35)}
@@ -16,7 +16,7 @@
 </style></head><body>
 <div id="toast"></div>
 <div id="fsb"><button id="fslp" onclick="navSL(-1)" style="display:none">◀</button><button onpointerdown="hld(event,()=>cT(-1))">- ½</button><span id="fsd">0</span><button onpointerdown="hld(event,()=>cT(1))">+ ½</button><button id="fab" onclick="tA()"># / b</button><span style="opacity:.4">|</span><button onpointerdown="hld(event,()=>cF(-.08))">A-</button><button onpointerdown="hld(event,()=>cF(.08))">A+</button><button onpointerdown="hld(event,()=>cH(-8))">H-</button><button onpointerdown="hld(event,()=>cH(8))">H+</button><button id="fsln" onclick="navSL(1)" style="display:none">▶</button><span style="opacity:.4">|</span><button onclick="openExportMenu()">📤</button><button style="background:#dc2626" onclick="tFS()">✕ Plein écran</button></div>
-<div class="tb"><span class="t">TransposeurWilly 32</span><div class="bg only-home"><button onclick="impmd.classList.add('open')">📥 Importer</button><button id="phb" onclick="openCam()">📷 Photo IA</button><button style="background:#0f766e" onclick="openCreator()">✨ Mode Creator</button><button onclick="openSL()">📋 Playlists</button><button onclick="openSyncModal()">🔄 Synchro</button></div><div id="sw"><input type="text" id="si" autocomplete="off" placeholder="🔍 Chercher un titre..."><button class="cs" type="button" onclick="cS()">✕</button><div id="sr"></div></div><div class="bg only-score"><button onclick="openSL()">📋 Playlists</button><button id="eb" onclick="tE()">📐 Atelier A4</button><button id="expb" onclick="openExportMenu()">📤 Exporter</button><button onclick="tFS()">⛶ Plein écran</button><button onclick="closeScore()">🏠 Accueil</button></div></div>
+<div class="tb"><span class="t">TransposeurWilly 33</span><div class="bg only-home"><button onclick="impmd.classList.add('open')">📥 Importer</button><button id="phb" onclick="openCam()">📷 Photo IA</button><button style="background:#0f766e" onclick="openCreator()">✨ Mode Creator</button><button onclick="openSL()">📋 Playlists</button><button onclick="openSyncModal()">🔄 Synchro</button></div><div id="sw"><input type="text" id="si" autocomplete="off" placeholder="🔍 Chercher un titre..."><button class="cs" type="button" onclick="cS()">✕</button><div id="sr"></div></div><div class="bg only-score"><button onclick="openSL()">📋 Playlists</button><button id="eb" onclick="tE()">📐 Atelier A4</button><button id="expb" onclick="openExportMenu()">📤 Exporter</button><button onclick="tFS()">⛶ Plein écran</button><button onclick="closeScore()">🏠 Accueil</button></div></div>
 <div class="cr-bar" id="crbar"><span>✨ Aperçu Mode Creator (non enregistré)</span><div style="display:flex;gap:8px"><button style="background:#0f766e;min-height:40px;padding:6px 12px;font-size:15px" onclick="backToCreator()">← Mode Creator</button><button style="background:#16a34a;min-height:40px;padding:6px 14px;font-size:15px" onclick="validateCreatorGrid()">✅ Valider & Créer la grille</button></div></div>
 <div class="sl-bar" id="slbar"><span id="slinfo">Playlist</span><div class="sl-nav"><button id="slp" onclick="navSL(-1)">◀ Précédent</button><button id="sln" onclick="navSL(1)">Suivant ▶</button><button style="background:#dc2626" onclick="exitSL()">Quitter liste</button></div></div>
 <div class="eb"><div class="ctrl-grp"><div class="ctrl-row"><button onpointerdown="hld(event,()=>cT(-1))">- ½</button><span id="esd" style="font-weight:800;min-width:24px;text-align:center">0</span><button onpointerdown="hld(event,()=>cT(1))">+ ½</button><button id="efab" onclick="tA()"># / b</button></div><span class="ctrl-lbl">Transposition</span></div><div class="ctrl-grp"><div class="ctrl-row"><button onpointerdown="hld(event,()=>cH(-8))">−</button><button onpointerdown="hld(event,()=>cH(8))">+</button></div><span class="ctrl-lbl">Hauteur</span></div><div class="ctrl-grp"><div class="ctrl-row"><button onpointerdown="hld(event,()=>cW(-5))">−</button><button onpointerdown="hld(event,()=>cW(5))">+</button></div><span class="ctrl-lbl">Largeur</span></div><div class="ctrl-grp"><div class="ctrl-row"><button onpointerdown="hld(event,()=>cF(-.08))">−</button><button onpointerdown="hld(event,()=>cF(.08))">+</button></div><span class="ctrl-lbl">Accords</span></div><div class="eb-act"><button id="notebtn" style="background:#475569" onclick="toggleNotes()">💬 Notes : Oui</button><button style="background:#0284c7" onclick="fitOnePageA4()">🗜 Remplir 1 page</button><button style="background:#0f766e" onclick="openRawEditor()">📝 Texte brut</button><button id="sv" onclick="sM()">💾 Sauver</button><button style="background:#2563eb" onclick="openExportMenu()">📤 Exporter</button><button style="background:#334155" onclick="tFS()">⛶ Plein écran</button><button id="ghb" style="background:#1d4ed8" onclick="pushToGitHub()">☁ GitHub</button><button style="background:#64748b" onclick="archiveCurrent()">🗑 Corbeille</button><button style="background:#d97706" onclick="rE()">Reset</button><button style="background:#dc2626" onclick="tE()">✕</button></div></div>
@@ -29,10 +29,10 @@
 <div id="slmd" class="mb"><div class="mc" style="max-width:860px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:6px"><h3 style="flex:1">📋 Playlists & Tonalités</h3><button style="background:#475569;min-height:40px;padding:6px 10px;font-size:14px" onclick="openArch()">🗑 Corbeille (<span id="arccnt">0</span>)</button><button style="background:#16a34a;min-height:40px;padding:6px 12px;font-size:15px" onclick="createSL()">+ Playlist</button></div><div id="sltabs" class="sl-tabs"></div><div id="slmeta" style="display:flex;gap:8px;align-items:center;margin-bottom:6px;flex-wrap:wrap"></div><div class="sl-cols"><div class="sl-col"><div class="sl-col-h">📚 Bibliothèque (clique pour numéroter)</div><div style="padding:6px;border-bottom:1px solid #e2e8f0"><input id="slfilter" class="sl-in" style="margin:0;padding:8px 10px;font-size:15px" placeholder="🔍 Filtrer les titres..." oninput="renderSLModal()"></div><div id="slalllist" class="sl-list"></div></div><div class="sl-col"><div class="sl-col-h">🎵 Playlist sélectionnée (ordre de passage)</div><div id="sllist" class="sl-list"></div></div></div><div style="display:flex;justify-content:space-between;gap:10px;margin-top:10px"><button id="slplay" style="background:#2563eb;flex:1" onclick="startSL()">▶ Lancer cette playlist</button><button style="background:#0f766e" onclick="printPlaylistSummary()">🖨 Imprimer la liste</button><button style="background:#64748b" onclick="slmd.classList.remove('open')">Fermer</button></div></div></div>
 <div id="armd" class="mb"><div class="mc" style="max-width:560px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;flex-wrap:wrap"><h3>🗑 Corbeille & Tri</h3><div style="display:flex;gap:6px"><button id="scanbtn" style="background:#2563eb;min-height:38px;padding:6px 10px;font-size:14px" onclick="scanLibrary()">🔍 Trier</button><button style="background:#dc2626;min-height:38px;padding:6px 10px;font-size:14px" onclick="emptyTrash()">🗑 Vider corbeille</button></div></div><div id="scanbox" style="display:none;background:#fef3c7;border:1px solid #f59e0b;border-radius:10px;padding:10px;margin-bottom:8px"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px"><b id="scantitle" style="color:#92400e;font-size:14px">Analyse...</b><button id="scanall" style="display:none;background:#dc2626;min-height:36px;padding:4px 10px;font-size:13px" onclick="archiveAllDetected()">🗑 Tout jeter</button></div><div id="scanlist" style="max-height:24vh;overflow-y:auto"></div></div><div id="arlist" class="sl-list"></div><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap"><button id="expzip" style="background:#16a34a;font-size:15px;flex:1" onclick="exportCleanZip()">💾 Exporter propre (.zip)</button><button style="background:#64748b" onclick="armd.classList.remove('open')">Fermer</button></div></div></div>
 <div id="cammd" class="mb"><div class="mc" style="max-width:540px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px"><h3>📷 Scanner une grille (IA)</h3><button style="background:#475569;min-height:38px;padding:6px 10px;font-size:13px" onclick="setApiKey()">⚙ Clé IA</button></div><div id="camstatus" style="font-size:14px;color:#475569;margin-bottom:8px"></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><button type="button" style="background:#2563eb;flex:1" onclick="camfi.click()">📸 Prendre une photo</button><button type="button" style="background:#0284c7;flex:1" onclick="galfi.click()">🖼 Galerie</button></div><input type="file" id="camfi" accept="image/*" capture="environment"><input type="file" id="galfi" accept="image/jpeg,image/png,image/webp"><div id="camres" style="display:none;flex-direction:column;gap:8px"><input id="camti" class="sl-in" placeholder="Titre du morceau"><textarea id="camtxt" rows="7" style="width:100%;padding:10px;font-size:16px;font-weight:700;border:2px solid var(--b);border-radius:8px;font-family:monospace"></textarea><button style="background:#16a34a" onclick="previewPhotoGrid()">👁 Ouvrir dans l'Atelier A4</button></div><div style="display:flex;justify-content:flex-end;margin-top:8px"><button style="background:#64748b" onclick="cammd.classList.remove('open')">Fermer</button></div></div></div>
-<div id="newmd" class="mb"><div class="mc" style="max-width:560px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;gap:8px"><h3>✨ Mode Creator</h3><select class="tsel" onchange="applyWordSize('newtxt',this.value);this.value=''" title="Surligne un mot puis choisis la taille"><option value="">Taille mot...</option><option value="11">11 px</option><option value="14">14 px</option><option value="18">18 px</option><option value="22">22 px</option><option value="26">26 px</option><option value="32">32 px</option></select></div><input id="newti" class="sl-in" placeholder="Titre du morceau" oninput="updateCreatorLive()"><div class="ch"><button type="button" class="cb" style="background:#0f766e;color:#fff;font-size:18px;padding:8px 14px" onclick="insNew(' | ')">| (Barre)</button><button type="button" class="cb" style="background:#334155;color:#fff" onclick="insNew('\n')">↵ Ligne</button><button type="button" class="cb" onclick="insNew('C')">C</button><button type="button" class="cb" onclick="insNew('D')">D</button><button type="button" class="cb" onclick="insNew('E')">E</button><button type="button" class="cb" onclick="insNew('F')">F</button><button type="button" class="cb" onclick="insNew('G')">G</button><button type="button" class="cb" onclick="insNew('A')">A</button><button type="button" class="cb" onclick="insNew('B')">B</button><button type="button" class="cb" onclick="insNew('#')">#</button><button type="button" class="cb" onclick="insNew('b')">b</button><button type="button" class="cb" onclick="insNew('-')">-</button><button type="button" class="cb" onclick="insNew('7')">7</button><button type="button" class="cb" onclick="insNew('M7')">M7</button><button type="button" class="cb" onclick="insNew('%')">%</button></div><textarea id="newtxt" rows="6" oninput="updateCreatorLive()" style="width:100%;padding:10px;font-size:16px;font-weight:700;border:2px solid var(--b);border-radius:8px;font-family:monospace"></textarea><div id="crprev" style="margin-top:6px;padding:8px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;max-height:110px;overflow-y:auto;font-size:14px"></div><div style="display:flex;justify-content:flex-end;gap:10px;margin-top:8px"><button style="background:#64748b" onclick="closeCreatorModal()">Annuler</button><button style="background:#2563eb" onclick="previewCreatorGrid()">👁 Ouvrir dans l'Atelier A4</button></div></div></div>
+<div id="newmd" class="mb"><div class="mc" style="max-width:560px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;gap:8px"><h3>✨ Mode Creator</h3><select class="tsel" onchange="applyWordSize('newtxt',this.value);this.value=''" title="Surligne un mot puis choisis la taille"><option value="">Taille mot...</option><option value="11">11 px</option><option value="14">14 px</option><option value="18">18 px</option><option value="22">22 px</option><option value="26">26 px</option><option value="32">32 px</option></select></div><input id="newti" class="sl-in" placeholder="Titre du morceau" oninput="updateCreatorLive()"><div class="ch"><button type="button" class="cb" style="background:#0f766e;color:#fff;font-size:18px;padding:8px 14px" onclick="insNew(' | ')">| (Barre)</button><button type="button" class="cb" style="background:#334155;color:#fff" onclick="insNew('\n')">↵ Ligne</button><button type="button" class="cb" style="background:#334155;color:#fff" onclick="insNew('C')">C</button><button type="button" class="cb" onclick="insNew('D')">D</button><button type="button" class="cb" onclick="insNew('E')">E</button><button type="button" class="cb" onclick="insNew('F')">F</button><button type="button" class="cb" onclick="insNew('G')">G</button><button type="button" class="cb" onclick="insNew('A')">A</button><button type="button" class="cb" onclick="insNew('B')">B</button><button type="button" class="cb" onclick="insNew('#')">#</button><button type="button" class="cb" onclick="insNew('b')">b</button><button type="button" class="cb" onclick="insNew('-')">-</button><button type="button" class="cb" onclick="insNew('7')">7</button><button type="button" class="cb" onclick="insNew('M7')">M7</button><button type="button" class="cb" onclick="insNew('%')">%</button></div><textarea id="newtxt" rows="6" oninput="updateCreatorLive()" style="width:100%;padding:10px;font-size:16px;font-weight:700;border:2px solid var(--b);border-radius:8px;font-family:monospace"></textarea><div id="crprev" style="margin-top:6px;padding:8px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;max-height:110px;overflow-y:auto;font-size:14px"></div><div style="display:flex;justify-content:flex-end;gap:10px;margin-top:8px"><button style="background:#64748b" onclick="closeCreatorModal()">Annuler</button><button style="background:#2563eb" onclick="previewCreatorGrid()">👁 Ouvrir dans l'Atelier A4</button></div></div></div>
 <script>const sd={textContent:''},ab={textContent:''};
 if('serviceWorker' in navigator && location.protocol.startsWith('http')){
-  const swCode="const C='mg-offline-v32';self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.add(self.registration.scope)));self.skipWaiting()});self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(caches.match(e.request,{ignoreSearch:true}).then(r=>r||fetch(e.request).then(res=>{if(res&&res.status===200){const cl=res.clone();caches.open(C).then(c=>c.put(e.request,cl))}return res}).catch(()=>caches.match(self.registration.scope))))});";
+  const swCode="const C='mg-offline-v33';self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.add(self.registration.scope)));self.skipWaiting()});self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(caches.match(e.request,{ignoreSearch:true}).then(r=>r||fetch(e.request).then(res=>{if(res&&res.status===200){const cl=res.clone();caches.open(C).then(c=>c.put(e.request,cl))}return res}).catch(()=>caches.match(self.registration.scope))))});";
   navigator.serviceWorker.register(URL.createObjectURL(new Blob([swCode],{type:'application/javascript'}))).then(()=>{const el=document.getElementById('ofs');if(el)el.textContent='✓ Application enregistrée pour fonctionner 100 % hors-ligne !'}).catch(()=>{});
 }
 let sm=0,fl=0,fs=1,gw=100,chH=56,em=0,cm=null,fn='',curId='',gs=null,ps=null,allFiles=[],ff=[],cb=null,txtCb=null,dirty=0,wl=null,ht=null,hi=null,dbInst=null,curFolderName='',detectedBad=[],creatorMode=0,hideNotes=0;
@@ -234,7 +234,7 @@ async function handlePhotoInput(e){
       if(/^TITRE\s*[:\-]/i.test(l))title=l.replace(/^TITRE\s*[:\-]\s*/i,'').trim()||title;
       else body.push(l);
     });
-    const cleanBody=body.map(l=>l.replace(/\b([A-G][#b]?)\s*(?:min|m)-?(?=\d|\/|\s|\||\$)/g,'\$1-'));
+    const cleanBody=body.map(l=>l.replace(/\b([A-G][#b]?)\s*(?:min|m)-?(?=\d|\/|\s|\||$)/g,'$1-'));
     camti.value=title;
     camtxt.value=cleanBody.join('\n');
     camstatus.innerHTML='✓ <b>Grille reconnue !</b> Vérifie et ouvre dans l\'Atelier A4 :';
@@ -246,7 +246,6 @@ async function handlePhotoInput(e){
 }
 camfi.onchange=handlePhotoInput;
 galfi.onchange=handlePhotoInput;
-
 function parseTextGrid(raw,fallbackTitle){
   const st=[],sections=[],notes={};let curSec=[],curTitle='';
   raw.split('\n').forEach(line=>{
@@ -265,7 +264,285 @@ function parseTextGrid(raw,fallbackTitle){
     if(rowNote)notes[si+'_'+ri]=rowNote;
     cells.forEach(c=>{
       if(!c)curSec.push({r:0,ch:[]});
-      else if(c==='%')curSec.push({r:1
+      else if(c==='%')curSec.push({r:1,ch:[]});
+      else curSec.push({r:0,ch:[],co:c});
+    });
+  });
+  if(curSec.length){st.push(curTitle);sections.push(curSec);}
+  return{ti:fallbackTitle,co:'',df:false,st,sections,notes};
+}
+function openDraftGrid(rawTitle,rawContent,fromCreator){
+  const title=cleanTitle(rawTitle)||'Nouvelle Grille';
+  const content=rawContent.trim();
+  if(!content){showToast("La grille est vide.");return;}
+  resetLayout();
+  cm='gri';
+  curId='draft_'+Date.now().toString(36);
+  fn=title+'.txt';
+  sm=0;fl=false;
+  fsd.textContent='0';esd.textContent='0';fab.textContent='#';efab.textContent='#';
+  gs=parseTextGrid(content,title);
+  creatorMode=fromCreator?1:0;
+  em=1;
+  document.body.classList.add('has-score','em');
+  eb.classList.add('active');
+  document.body.classList.toggle('is-creator',!!creatorMode);
+  updateSLBar();
+  rG();
+  setDirty(1);
+}
+function previewPhotoGrid(){
+  cammd.classList.remove('open');
+  openDraftGrid(camti.value,camtxt.value,false);
+}
+function previewCreatorGrid(){
+  newmd.classList.remove('open');
+  openDraftGrid(newti.value,newtxt.value,true);
+}
+async function validateCreatorGrid(){
+  await sM();
+  creatorMode=0;
+  document.body.classList.remove('is-creator');
+}
+function archiveCurrent(){
+  if(!curId){showToast("Ouvre d'abord une partition.");return;}
+  const it=allFiles.find(x=>x.id===curId);
+  const title=fn.replace(/\.(gri|pdf|txt)$/i,'');
+  if(!confirm("Mettre « "+title+" » à la corbeille ?"))return;
+  if(it&&confirm("Veux-tu aussi la supprimer de GitHub en même temps ?")){
+    deleteFromGitHub(it.name).catch(e=>showToast("GitHub : "+e.message));
+  }
+  if(it){
+    archivedSet.add(curId);
+    saveArchived();
+    for(const k in slData.lists)slData.lists[k]=slData.lists[k].filter(x=>x!==curId);
+    saveSLData();
+  }
+  if(slData.playing)exitSL();
+  dirty=0;creatorMode=0;
+  closeScore();
+  refreshVisibleList();
+  showToast("🗑 Mis à la corbeille");
+}
+function restoreArchived(id){
+  archivedSet.delete(id);
+  saveArchived();
+  refreshVisibleList();
+  renderArchModal();
+}
+async function deleteLocalForever(id,refreshSync){
+  if(!confirm("Supprimer définitivement ce fichier de la mémoire de l'appareil ?"))return;
+  archivedSet.delete(id);saveArchived();
+  allFiles=allFiles.filter(x=>x.id!==id);
+  for(const k in slData.lists)slData.lists[k]=slData.lists[k].filter(x=>x!==id);
+  saveSLData();
+  const db=await openDB();
+  await new Promise(res=>{
+    const tx=db.transaction(['blobs','folder'],'readwrite');
+    tx.objectStore('blobs').delete(id);
+    tx.objectStore('folder').put(allFiles,'index');
+    tx.oncomplete=res;
+  });
+  refreshVisibleList();
+  renderArchModal();
+  if(refreshSync&&syncmd.classList.contains('open'))openSyncModal();
+}
+async function emptyTrash(){
+  const archIds=Array.from(archivedSet);
+  if(!archIds.length){showToast("La corbeille est déjà vide.");return;}
+  if(!confirm("Vider définitivement les "+archIds.length+" partition(s) de la corbeille ?"))return;
+  const db=await openDB();
+  allFiles=allFiles.filter(x=>!archivedSet.has(x.id));
+  await new Promise(res=>{
+    const tx=db.transaction(['blobs','folder'],'readwrite');
+    const bs=tx.objectStore('blobs');
+    archIds.forEach(id=>bs.delete(id));
+    tx.objectStore('folder').put(allFiles,'index');
+    tx.oncomplete=res;
+  });
+  archivedSet.clear();
+  saveArchived();
+  refreshVisibleList();
+  renderArchModal();
+  showToast("✓ Corbeille vidée !");
+}
+function openArch(){
+  renderArchModal();
+  armd.classList.add('open');
+}
+function renderArchModal(){
+  const archIds=Array.from(archivedSet);
+  if(!archIds.length){
+    arlist.innerHTML='<div style="padding:20px;text-align:center;color:#64748b">La corbeille est vide.</div>';
+    return;
+  }
+  const mapById={};allFiles.forEach(x=>mapById[x.id]=x);
+  arlist.innerHTML=archIds.map(id=>{
+    const it=mapById[id];
+    const label=it?it.cn+' (.'+it.ext+')':id.replace(/\.(gri|pdf|txt)$/i,'');
+    return '<div class="sl-row"><span class="sl-row-n">'+ex(label)+'</span><div class="sl-act"><button style="background:#16a34a;color:#fff;padding:6px 10px" onclick="restoreArchived(\''+id+'\')">↩</button><button class="del" onclick="deleteLocalForever(\''+id+'\',false)">🗑</button></div></div>';
+  }).join('');
+}
+function toggleItemInSL(id){
+  if(!slData.active||!slData.lists[slData.active]){
+    const k=Object.keys(slData.lists)[0]||'Concert 1';
+    if(!slData.lists[k])slData.lists[k]=[];
+    slData.active=k;
+  }
+  const list=slData.lists[slData.active];
+  const idx=list.indexOf(id);
+  if(idx===-1)list.push(id);else list.splice(idx,1);
+  saveSLData();
+  updateSLBar();
+  renderSLModal();
+}
+function updateSLBar(){
+  const activeName=slData.playing;
+  const list=activeName?slData.lists[activeName]:null;
+  const on=!!(list&&list.length);
+  document.body.classList.toggle('sl-on',on);
+  fslp.style.display=on?'inline-flex':'none';
+  fsln.style.display=on?'inline-flex':'none';
+  if(on){
+    const curSongId=list[slData.pos];
+    const k=getSongKey(curSongId);
+    slinfo.textContent='📋 '+activeName+' ('+(slData.pos+1)+' / '+list.length+')'+(k?' — ['+k+']':'');
+    slp.disabled=slData.pos<=0;
+    sln.disabled=slData.pos>=list.length-1;
+    fslp.disabled=slData.pos<=0;
+    fsln.disabled=slData.pos>=list.length-1;
+  }
+}
+function navSL(dir){
+  if(!slData.playing)return;
+  const list=slData.lists[slData.playing]||[];
+  const np=slData.pos+dir;
+  if(np<0||np>=list.length)return;
+  const targetId=list[np];
+  const idx=ff.findIndex(x=>x.id===targetId);
+  if(idx===-1){showToast("Morceau dans la corbeille ou introuvable.");return;}
+  slData.pos=np;
+  sS(idx,true);
+}
+function exitSL(){
+  slData.playing=null;
+  updateSLBar();
+}
+function openSL(){
+  if(!Object.keys(slData.lists).length)slData.lists['Concert 1']=[];
+  if(!slData.lists[slData.active])slData.active=Object.keys(slData.lists)[0];
+  renderSLModal();
+  slmd.classList.add('open');
+}
+function createSL(){
+  openTextModal("Nom de la nouvelle playlist","Concert "+(Object.keys(slData.lists).length+1),false,name=>{
+    if(!name||!name.trim())return;
+    const clean=name.trim();
+    if(!slData.lists[clean])slData.lists[clean]=[];
+    slData.active=clean;
+    saveSLData();renderSLModal();
+  });
+}
+function renameSL(){
+  const oldN=slData.active;
+  openTextModal("Renommer la playlist",oldN,false,name=>{
+    if(!name||!name.trim()||name.trim()===oldN)return;
+    const clean=name.trim();
+    slData.lists[clean]=slData.lists[oldN]||[];
+    delete slData.lists[oldN];
+    if(slData.playing===oldN)slData.playing=clean;
+    slData.active=clean;
+    saveSLData();updateSLBar();renderSLModal();
+  });
+}
+function deleteSL(){
+  const delN=slData.active;
+  if(!delN)return;
+  if(!confirm("Supprimer la playlist « "+delN+" » ?"))return;
+  delete slData.lists[delN];
+  if(slData.playing===delN)slData.playing=null;
+  if(!Object.keys(slData.lists).length)slData.lists['Concert 1']=[];
+  slData.active=Object.keys(slData.lists)[0];
+  saveSLData();updateSLBar();renderSLModal();
+}
+function moveSLItem(i,dir){
+  const list=slData.lists[slData.active]||[];
+  const ni=i+dir;
+  if(ni<0||ni>=list.length)return;
+  const tmp=list[i];list[i]=list[ni];list[ni]=tmp;
+  saveSLData();renderSLModal();
+}
+function removeSLItem(i){
+  const list=slData.lists[slData.active]||[];
+  list.splice(i,1);
+  saveSLData();updateSLBar();renderSLModal();
+}
+function startSL(startPos){
+  const list=slData.lists[slData.active]||[];
+  if(!list.length){showToast("Cette playlist est vide.");return;}
+  slData.playing=slData.active;
+  slData.pos=typeof startPos==='number'?startPos:0;
+  const idx=ff.findIndex(x=>x.id===list[slData.pos]);
+  slmd.classList.remove('open');
+  if(idx!==-1)sS(idx,true);
+  else showToast("Morceau introuvable ou dans la corbeille.");
+}
+function printPlaylistSummary(){
+  const list=slData.lists[slData.active]||[];
+  if(!list.length){showToast("Cette playlist est vide.");return;}
+  const mapById={};ff.forEach(x=>mapById[x.id]=x);
+  const w=window.open('','_blank');
+  if(!w){showToast("Autorise l'ouverture de la fenêtre d'impression.");return;}
+  const rows=list.map((id,i)=>{
+    const it=mapById[id],title=it?it.cn:id,k=getSongKey(id);
+    return '<div style="padding:8px 0;border-bottom:1px solid #cbd5e1;font-size:18px;font-weight:700">'+(i+1)+'. '+ex(title)+(k?' <span style="color:#1e3a5f">('+ex(k)+')</span>':'')+'</div>';
+  }).join('');
+  w.document.write('<html><head><title>'+ex(slData.active)+'</title></head><body style="font-family:sans-serif;padding:24px"><h1 style="border-bottom:2px solid #000;padding-bottom:8px">'+ex(slData.active)+'</h1>'+rows+'<script>window.print()<\/script></body></html>');
+  w.document.close();
+}
+function renderSLModal(){
+  arccnt.textContent=archivedSet.size;
+  const names=Object.keys(slData.lists);
+  sltabs.innerHTML=names.map(n=>'<button class="sl-tab'+(n===slData.active?' act':'')+'" onclick="slData.active=\''+n.replace(/'/g,"\\'")+'\';saveSLData();renderSLModal()">'+ex(n)+' ('+(slData.lists[n]?.length||0)+')</button>').join('');
+  slmeta.innerHTML='<span style="font-size:14px;color:#475569;flex:1">Active : <b>'+ex(slData.active)+'</b></span><button class="cb" style="padding:6px 10px;font-size:14px;min-height:36px" onclick="renameSL()">✏ Renommer</button><button class="cb" style="padding:6px 10px;font-size:14px;min-height:36px;background:#fee2e2;color:#dc2626" onclick="deleteSL()">🗑 Supprimer</button>';
+  const list=slData.lists[slData.active]||[];
+  const q=(document.getElementById('slfilter')?.value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+  const pool=q?ff.filter(f=>f.nn.includes(q)):ff;
+  slalllist.innerHTML=pool.length?pool.slice(0,250).map(x=>{
+    const pos=list.indexOf(x.id);
+    const k=getSongKey(x.id);
+    return '<div class="sl-row" onclick="toggleItemInSL(\''+x.id+'\')"><span class="sl-row-n"><span class="num-badge'+(pos!==-1?' on':'')+'">'+(pos!==-1?(pos+1):'')+'</span><span>'+ex(x.cn)+(k?' <small style="color:#64748b">('+ex(k)+')</small>':'')+'</span></span></div>';
+  }).join(''):'<div style="padding:16px;text-align:center;color:#64748b">Aucun titre</div>';
+  if(!list.length){
+    sllist.innerHTML='<div style="padding:24px;text-align:center;color:#64748b">Playlist vide.<br><small>Clique sur les titres à gauche dans l\'ordre souhaité.</small></div>';
+    return;
+  }
+  const mapById={};ff.forEach(x=>mapById[x.id]=x);
+  sllist.innerHTML=list.map((id,i)=>{
+    const it=mapById[id];
+    const label=it?it.cn:id.replace(/\.(gri|pdf|txt)$/i,'');
+    const k=getSongKey(id);
+    return '<div class="sl-row'+(id===curId?' cur':'')+'"><span class="sl-row-n"><span onclick="startSL('+i+')">'+(i+1)+'. '+ex(label)+'</span> <span class="key-tag" title="Modifier la tonalité" onclick="event.stopPropagation();editSongKey(\''+id+'\')">('+(k?ex(k):'+ ton')+')</span></span><div class="sl-act"><button onclick="moveSLItem('+i+',-1)">▲</button><button onclick="moveSLItem('+i+',1)">▼</button><button class="del" onclick="removeSLItem('+i+')">✕</button></div></div>';
+  }).join('');
+}
+function closeScore(){
+  if((dirty||creatorMode||String(curId).startsWith('draft_'))&&!confirm("Cette grille n'a pas été sauvegardée. Fermer et perdre les modifications ?"))return;
+  cm=null;gs=null;ps=null;fn='';curId='';sm=0;creatorMode=0;em=0;
+  resetLayout();
+  fsd.textContent='0';esd.textContent='0';setDirty(0);
+  document.body.classList.remove('has-score','is-creator','fs','em');
+  eb.classList.remove('active');
+  si.value='';
+  sh.innerHTML=ff.length?'<div class="es"><b>'+ff.length+' morceaux en mémoire !</b><br>Choisis un titre dans la recherche ci-dessus ou ouvre tes <b>📋 Playlists</b>.</div>':'<div class="es">Ouvre ton répertoire via <b>📥 Importer</b>, scanne via <b>📷 Photo IA</b> ou crée via <b>✨ Mode Creator</b>.</div>';
+  if(ff.length)uSR(1);
+}
+function fitG(){if(cm!=='gri')return;const gcs=sh.querySelectorAll('.gc');gcs.forEach(c=>c.style.minHeight='')}
+function setDirty(v){dirty=v;sv.classList.toggle('dirty',!!v);sv.textContent=v?'💾 Sauver *':'💾 Sauver'}
+function cT(d){sm+=d;if(sm>11)sm-=12;if(sm<-11)sm+=12;const txt=(sm>0?'+':'')+sm;fsd.textContent=txt;esd.textContent=txt;rA();if(gs&&curId){updateDetectedKey(curId,gs);updateSLBar()}}
+function tA(){fl=!fl;const txt=fl?'b':'#';fab.textContent=txt;efab.textContent=txt;rA();if(gs&&curId){updateDetectedKey(curId,gs);updateSLBar()}}
+function cF(d){fs=Math.min(3.5,Math.max(.5,+(fs+d).toFixed(2)));document.documentElement.style.setProperty('--s',fs);if(cm==='pdf')rS()}
+function cH(d){chH=Math.min(240,Math.max(20,chH+d));document.documentElement.style.setProperty('--h',chH+'px')}
+function cW(d){gw=Math.min(100,Math.max(40,gw+d));document.documentElement.style.setProperty('--gw',gw+'%')}
 function tE(){em=!em;if(em&&document.body.classList.contains('fs'))document.body.classList.remove('fs');document.body.classList.toggle('em',em);eb.classList.toggle('active',em);if(cm==='gri')rG()}
 function oM(v,f){cb=f;ei.value=v;md.classList.add('open');setTimeout(()=>{ei.focus();ei.select()},50)}
 function aC(t){ei.value+=t;ei.focus()}
